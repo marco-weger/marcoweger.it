@@ -176,7 +176,7 @@
   }
 
   var cmds = {
-    help: function () { print(t('comandi: whoami, ls, cat caffe.txt, matrix, sudo assumimi, hal, stacca, 42, fuori-orario, connetti, disconnetti, clear, exit', 'commands: whoami, ls, cat caffe.txt, matrix, sudo hire-me, hal, stacca, 42, off-hours, plug in, unplug, clear, exit')); },
+    help: function () { print(t('comandi: whoami, ls, cat caffe.txt, matrix, sudo assumimi, hal, stacca, 42, fuori-orario, connetti, disconnetti, fabbrica, clear, exit', 'commands: whoami, ls, cat caffe.txt, matrix, sudo hire-me, hal, stacca, 42, off-hours, plug in, unplug, play, clear, exit')); },
     whoami: function () { print(t('marco weger. integration engineer. trasformo caffè in integrazioni.', 'marco weger. integration engineer. I turn coffee into integrations.')); },
     ls: function () { print(t('lavori/          (in compilazione)\nside-projects/   (vuota, per ora)\ncaffe.txt', 'projects/        (compiling)\nside-projects/   (empty, for now)\ncaffe.txt')); },
     'cat caffe.txt': function () { print(t('Offro io. hello@marcoweger.it', 'My treat. hello@marcoweger.it'), 'hl'); },
@@ -203,10 +203,16 @@
       print(t('Connessione stabilita. Latenza: trascurabile. Caffè: necessario.', 'Link established. Latency: negligible. Coffee: required.'), 'hl');
     },
     disconnetti: function () { plug(false); print(t('Cavo scollegato. Torno serio.', 'Cable unplugged. Back to serious.')); },
+    fabbrica: function () {
+      var d = document.createElement('div'); d.className = 'hl';
+      d.textContent = t('Sei macchine, tre porte, due minuti: ', 'Six machines, three ports, two minutes: ');
+      var a = document.createElement('a'); a.href = 'fabbrica/'; a.textContent = '/fabbrica/';
+      d.appendChild(a); out.appendChild(d); out.scrollTop = out.scrollHeight;
+    },
     clear: function () { out.textContent = ''; },
     exit: function () { print('Hasta la vista, baby.', 'hl'); setTimeout(closeCon, 900); }
   };
-  cmds['sudo hire-me'] = cmds['sudo assumimi']; cmds.aiuto = cmds.help; cmds['off-hours'] = cmds['fuori-orario']; cmds.hobby = cmds['fuori-orario']; cmds['plug in'] = cmds.connetti; cmds.collega = cmds.connetti; cmds.unplug = cmds.disconnetti; cmds.scollega = cmds.disconnetti; cmds['cat coffee.txt'] = cmds['cat caffe.txt'];
+  cmds['sudo hire-me'] = cmds['sudo assumimi']; cmds.aiuto = cmds.help; cmds['off-hours'] = cmds['fuori-orario']; cmds.hobby = cmds['fuori-orario']; cmds['plug in'] = cmds.connetti; cmds.collega = cmds.connetti; cmds.unplug = cmds.disconnetti; cmds.scollega = cmds.disconnetti; cmds['cat coffee.txt'] = cmds['cat caffe.txt']; cmds.gioca = cmds.fabbrica; cmds.play = cmds.fabbrica;
   // Like a real shell: Up/Down walk the history, Tab completes a command name.
   var hist = [], hpos = 0;
   form.addEventListener('submit', function (e) {

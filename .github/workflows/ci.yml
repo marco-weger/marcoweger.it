@@ -33,6 +33,7 @@ jobs:
       urls: |
         http://127.0.0.1:8000/
         http://127.0.0.1:8000/privacy.html
+        http://127.0.0.1:8000/fabbrica/
 
   frontend-404:  # the 404 page is noindex on purpose, so no SEO budget
     if: github.event_name == 'workflow_dispatch' || (github.base_ref || github.ref_name) == 'prod'

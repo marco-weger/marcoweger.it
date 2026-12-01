@@ -2,6 +2,19 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning: [SemVer](https://semver.org/).
 
+## [1.3.0] - 2026-12-01
+
+### Added
+- "Fabbrica" at `/fabbrica/`: a two-minute 3D game (Italian), wire the machines to the ERP before the queues fill up. Best score kept in `localStorage` only. three.js r128 vendored in `site/vendor/`, fonts self-hosted, same CSP as the home.
+- Entry points on the home: one line in "Work in progress" (IT and EN) and the terminal command `fabbrica` (aliases `gioca`, `play`).
+- `/fabbrica/` in `sitemap.xml` and in the CI axe and Lighthouse checks; the deploy stamps its version too (R-002).
+
+### Fixed
+- Saved English preference no longer sets `lang="en"` on the Italian-only pages (privacy, 404).
+
+### Changed
+- Cache-busting query bumped to `v=11`.
+
 ## [1.2.2] - 2026-11-27
 
 ### Fixed

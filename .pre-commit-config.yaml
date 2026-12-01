@@ -4,6 +4,8 @@
 # same regex as commits.yml / okapi-gates.yml.
 default_install_hook_types: [pre-commit, commit-msg]
 minimum_pre_commit_version: "4.4.0"
+# Vendored third-party files are never linted or size-checked.
+exclude: ^site/vendor/
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0

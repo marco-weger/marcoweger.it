@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Fabbrica · Marco Weger</title>
+<meta name="description" content="Un gioco da due minuti: sei macchine, tre porte di rete, un gestionale e un Excel che chiede aiuto. Collega tutto prima che i dati vadano persi.">
+<link rel="canonical" href="https://marcoweger.it/fabbrica/">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marcoweger.it/fabbrica/">
+<meta property="og:title" content="Fabbrica · Marco Weger">
+<meta property="og:description" content="Sei macchine, tre porte, un gestionale. Due minuti per non perdere dati.">
+<meta property="og:image" content="https://marcoweger.it/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="/fonts.css?v=11">
+<link rel="stylesheet" href="/mw.css?v=11">
+<link rel="stylesheet" href="/fabbrica/fabbrica.css?v=11">
+<script src="/boot.js?v=11"></script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="labels"></div>
+
+<header class="hud" id="hud" hidden>
+  <div class="hud-in">
+    <p class="mark">Fabbrica</p>
+    <div class="stats">
+      <div class="stat hot"><span>punti</span><b id="sScore">0</b></div>
+      <div class="stat"><span>combo</span><b id="sCombo">x1</b></div>
+      <div class="stat"><span>porte</span><b id="sPorts">0/3</b></div>
+      <div class="stat"><span>dati persi</span><b id="sLost">0</b></div>
+      <div class="stat"><span>turno</span><b id="sTime">2:00</b></div>
+    </div>
+  </div>
+  <div class="timebar" id="timebar"></div>
+</header>
+
+<div id="toasts" aria-live="polite"></div>
+
+<footer class="log" id="log" hidden>
+  <div id="line">&gt; turno in attesa</div>
+  <div class="hint">tocca una macchina: collega · scollega · ripara</div>
+</footer>
+
+<div class="ov" id="start">
+  <div class="card">
+    <div class="card-head"><p class="mark">Fabbrica</p><span class="sub">turno di 2 minuti</span></div>
+    <div class="card-body">
+      <h1>Le macchine producono dati. <mark>Portali al gestionale.</mark></h1>
+      <p class="lead">Una fabbrica che non esiste, con i problemi di una vera. Ogni macchina accumula dati: se la coda si riempie, quei dati sono persi.</p>
+      <ul class="rules">
+        <li>Tocca una macchina per collegarla con un cavo al gestionale. Le porte dello switch sono poche: scegli chi collegare.</li>
+        <li>Tocca una macchina già collegata per scollegarla e liberare la porta.</li>
+        <li>Se un cavo cade diventa arancione: toccalo in fretta per ripararlo.</li>
+        <li>Quando Excel chiede aiuto, toccalo per migrare il foglio nel gestionale.</li>
+      </ul>
+      <div class="row">
+        <button class="btn" id="go" type="button">Inizia il turno</button>
+        <a class="ghost" href="/">torna al sito</a>
+        <span class="best" id="bestStart"></span>
+      </div>
+      <p class="ver">v0.0.0-dev · 0000000</p>
+    </div>
+  </div>
+</div>
+
+<div class="ov" id="end" hidden>
+  <div class="card">
+    <div class="card-head"><p class="mark">Fabbrica</p><span class="sub">fine turno</span></div>
+    <div class="card-body">
+      <div>
+        <div class="rank" id="eRank">qualifica</div>
+        <div class="score-big" id="eScore">0</div>
+      </div>
+      <dl class="kv">
+        <dt>dati consegnati</dt><dd id="eDel">0</dd>
+        <dt>dati persi</dt><dd id="eLost">0</dd>
+        <dt>dati salvati</dt><dd id="ePct">0%</dd>
+        <dt>combo massima</dt><dd id="eCombo">0</dd>
+        <dt>record personale</dt><dd id="eBest">0</dd>
+      </dl>
+      <div class="ach" id="eAch"></div>
+      <div class="row">
+        <button class="btn" id="again" type="button">Un altro turno</button>
+        <a class="ghost" href="/">torna al sito</a>
+      </div>
+      <div class="cta">
+        <p>La tua fabbrica perde dati per davvero? Scrivimi.</p>
+        <div class="mail"><span id="addr">hello@marcoweger.it</span><button type="button" id="copy">copia</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/vendor/three.min.js?v=11"></script>
+<script src="/fabbrica/fabbrica.js?v=11"></script>
+</body>
+</html>

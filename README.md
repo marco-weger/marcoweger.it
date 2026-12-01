@@ -15,6 +15,8 @@ Personal site of Marco Weger, integration engineer and IT consultant. Static HTM
 | `site/script.js` | Language and theme switch, copy button, scroll effects, hidden terminal |
 | `site/fonts.css`, `site/fonts/` | Space Grotesk and JetBrains Mono, self-hosted (SIL OFL 1.1) |
 | `site/privacy.html`, `site/404.html` | Privacy notice and themed 404 |
+| `site/fabbrica/` | "Fabbrica" 3D mini game (Italian only): `index.html`, `fabbrica.css`, `fabbrica.js`. Best score in `localStorage` (`fabbrica-best`) |
+| `site/vendor/three.min.js` | three.js r128, vendored unchanged (MIT) |
 | `site/og.png`, `site/favicon*`, `site/apple-touch-icon.png` | Share preview and icons |
 | `site/CNAME`, `site/robots.txt`, `site/sitemap.xml` | Domain and indexing |
 | `.github/workflows/pages.yml` | Job `deploy-prod`: deploys `site/` to GitHub Pages on push to `prod` |
