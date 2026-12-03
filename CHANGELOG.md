@@ -9,7 +9,7 @@ New home for the launch: from "integration engineer" to IT consultant for manufa
 ### Added
 - New home: scroll-driven 3D hero (paper forms burn into data that lands on a live dashboard; drag to rotate, clickable machines with a detail panel), then what I do, three case studies, method, why me, background and contact. three.js r128 vendored in `site/vendor/`, Caveat font self-hosted for the handwriting. The 3D starts on the first gesture (touch, mouse move, wheel, key, scroll) and only with WebGL and without reduced motion; until then, or otherwise, the hero is static HTML.
 - `/su-di-me/`: booking system and MSc thesis.
-- Final home copy: intro statement after the hero, "what I do" as before / during / after, case studies with before / after and a key-number strip, three-phase method timeline, keywords highlighted, stack as 18 official logos from Simple Icons (CC0, inline SVG, credited in the README).
+- Final home copy: intro statement after the hero, "what I do" as before / during / after, case studies with before / after and a key-number strip, three-phase method timeline, keywords highlighted, stack as a data path from machine to decision (field, integration, data, platform, decision) with official logos from Simple Icons (CC0, inline SVG, credited in the README).
 - "A bit more about me" round trip: going back from `/su-di-me/` returns to the same point of the home.
 - IT and EN for every string, canvas texts included.
 - New `og.png`, title, description, JSON-LD (job title, LinkedIn URL, address).

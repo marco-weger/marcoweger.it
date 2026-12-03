@@ -54,5 +54,5 @@ When a CSS/JS file changes, bump the `?v=` query on every page that links it (ca
 
 ## Credits
 
-- Stack logos on the home: [Simple Icons](https://simpleicons.org/) (CC0), inlined as SVG. The marks belong to their respective owners.
+- Stack logos on the home: [Simple Icons](https://simpleicons.org/) (CC0), inlined as SVG; the SQL Server icon comes from simple-icons v9 (removed in later versions). The marks belong to their respective owners.
 - three.js r128 (MIT), Space Grotesk, JetBrains Mono and Caveat (SIL OFL), all self-hosted.
