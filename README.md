@@ -9,7 +9,7 @@ Personal site of Marco Weger, integration engineer and IT consultant. Static HTM
 | Path | What |
 | --- | --- |
 | `site/index.html` | The home (IT + EN in the same file, `lang-it` / `lang-en` classes) |
-| `site/home.css`, `site/home.js` | Home layout and the 3D hero (three.js, starts after first paint; static hero without WebGL or with reduced motion) |
+| `site/home.css`, `site/home.js` | Home layout and the 3D hero (three.js, starts on the first gesture; static hero without WebGL or with reduced motion) |
 | `site/su-di-me/` | "Su di me" page |
 | `site/vendor/three.min.js` | three.js r128, vendored unchanged (MIT) |
 | `site/styles.css` | Layout of privacy and 404 |

@@ -1,6 +1,6 @@
 /* Home hero: scroll-driven 3D story (paper cloud, papers burn into particles, particles land on a monitor that boots
    into a live dashboard). Ported from the CoworkOS prototype "portfolio-home".
-   - Starts only after first paint (load + idle), and only with WebGL and without prefers-reduced-motion;
+   - Starts on the first user gesture, and only with WebGL and without prefers-reduced-motion;
      otherwise the hero stays the static HTML block and nothing here runs.
    - three.js r128 is vendored in /vendor/ and loaded on demand.
    - Every canvas text follows the IT/EN toggle (script.js fires "langchange" on <html>). Example data only. */
@@ -12,15 +12,21 @@
   function hasWebGL() { try { var c = document.createElement("canvas"); return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl"))); } catch (e) { return false; } }
   if (!hasWebGL()) return;
 
+  // The 3D starts on the first gesture (touch, mouse move, wheel, key, scroll), not on load: the page is
+  // complete and readable as static HTML first, and the ~600 KB of three.js costs nothing until someone is there.
+  // ponytail: no timer fallback; a visitor who never touches the page keeps the static hero.
+  var EVENTS = ["pointerdown", "pointermove", "touchstart", "wheel", "keydown", "scroll"], booted = false;
   function boot() {
-    if (scrollY > 40) return;   // visitor already reading the content: keep the static hero, no layout jump
+    if (booted) return; booted = true;
+    EVENTS.forEach(function (e) { removeEventListener(e, boot, true); });
+    // already past the hero: keep the static page, inserting the scroll story now would move the content away
+    if (scrollY > innerHeight * 0.6) return;
     var s = document.createElement("script");
     s.src = "vendor/three.min.js?v=12";
     s.onload = function () { try { start(); } catch (e) { html.classList.remove("webgl"); } };
     document.body.appendChild(s);
   }
-  function later() { if ("requestIdleCallback" in window) requestIdleCallback(boot, { timeout: 2000 }); else setTimeout(boot, 300); }
-  if (document.readyState === "complete") later(); else addEventListener("load", later);
+  EVENTS.forEach(function (e) { addEventListener(e, boot, { capture: true, passive: true }); });
 
   function start() {
   var MOBILE = window.innerWidth < 720;

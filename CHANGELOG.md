@@ -7,7 +7,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 New home for the launch: from "integration engineer" to IT consultant for manufacturing companies.
 
 ### Added
-- New home: scroll-driven 3D hero (paper forms burn into data that lands on a live dashboard; drag to rotate, clickable machines with a detail panel), then what I do, three case studies, method, why me, background and contact. three.js r128 vendored in `site/vendor/`, Caveat font self-hosted for the handwriting. The 3D starts after first paint and only with WebGL and without reduced motion; otherwise the hero is static HTML.
+- New home: scroll-driven 3D hero (paper forms burn into data that lands on a live dashboard; drag to rotate, clickable machines with a detail panel), then what I do, three case studies, method, why me, background and contact. three.js r128 vendored in `site/vendor/`, Caveat font self-hosted for the handwriting. The 3D starts on the first gesture (touch, mouse move, wheel, key, scroll) and only with WebGL and without reduced motion; until then, or otherwise, the hero is static HTML.
 - `/su-di-me/`: booking system and MSc thesis.
 - IT and EN for every string, canvas texts included.
 - New `og.png`, title, description, JSON-LD (job title, LinkedIn URL, address).
