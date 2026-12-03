@@ -168,18 +168,17 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .st-i p { margin: 0; font-size: 16px; color: var(--soft); line-height: 1.45; }
 .stack { margin-top: 28px; border: 1px solid var(--line); padding: 20px 22px 22px; }
 .stack-l { margin: 0 0 14px; font-family: var(--mono); font-size: 13px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--lime); }
-/* stack as a data path: five groups, machine to decision. Tiles: grey at rest; hover / keyboard focus shows brand colour, name and bar */
-.sflow { display: flex; }
-.sg { position: relative; box-sizing: content-box; flex: 1 1 0; min-width: 0; padding-right: 22px; }
-.sg.n2 { flex-grow: 2; } .sg.n4 { flex-grow: 4; } .sg.n6 { flex-grow: 6; }
-.sg:last-child { padding-right: 0; }
-.sg:not(:last-child)::after { content: "→"; position: absolute; right: 2px; top: 64px; color: var(--lime); font-family: var(--mono); font-size: 16px; }
-.sg-l { margin: 0 0 10px; font-family: var(--mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
-.logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.sg.n1 .logos { grid-template-columns: 1fr; } .sg.n2 .logos { grid-template-columns: repeat(2, 1fr); } .sg.n4 .logos { grid-template-columns: repeat(4, 1fr); } .sg.n6 .logos { grid-template-columns: repeat(6, 1fr); }
-.logos li { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; height: 104px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); outline: none; overflow: hidden; transition: background-color .3s ease; }
-.logos svg { width: 34px; height: 34px; fill: #5d6469; transform: translateY(10px); transition: fill .3s ease, transform .35s cubic-bezier(.2,.7,.2,1); display: block; }
+/* stack: one flat grid, one cell per tool, full borders with -1px margins so the last row closes cleanly. Tiles: grey at rest; hover / keyboard focus shows brand colour, name and bar */
+.logos { display: grid; grid-template-columns: repeat(9, 1fr); list-style: none; margin: 0; padding: 0; }
+.logos li { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; height: 104px; border: 1px solid var(--line); margin: 0 -1px -1px 0; outline: none; overflow: hidden; transition: background-color .3s ease; }
+.logos svg { width: 34px; height: 34px; fill: color-mix(in srgb, var(--c) calc(var(--px, 0) * 100%), #5d6469); transform: translateY(10px); transition: fill .3s ease, transform .35s cubic-bezier(.2,.7,.2,1); display: block; }
 .logos .lg-siemens svg { width: 60px; }
+/* protocols and Loki have no Simple Icons mark: typographic badge, not a drawn logo */
+.logos .glyph { font: 700 13px/1 var(--mono); letter-spacing: 1.5px; padding: 7px 8px; border: 1.5px solid currentColor; color: color-mix(in srgb, var(--c) calc(var(--px, 0) * 100%), #5d6469); transform: translateY(10px); transition: color .3s ease, transform .35s cubic-bezier(.2,.7,.2,1); }
+.logos li:hover .glyph, .logos li:focus-visible .glyph { color: var(--c); transform: translateY(0); }
+.logos li.more { cursor: default; }
+.logos li.more::before { display: none; }
+.logos li.more span { font: 12px/1.35 var(--mono); color: var(--muted); text-align: center; letter-spacing: .3px; }
 .logos .lname { font-family: var(--mono); font-size: 10.5px; line-height: 1.2; text-align: center; padding: 0 4px; max-width: 100%; color: var(--text); opacity: 0; transform: translateY(8px); transition: opacity .25s ease, transform .35s cubic-bezier(.2,.7,.2,1); }
 .logos li::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--c, var(--lime)); transform: scaleX(0); transform-origin: left; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
 .logos li:hover, .logos li:focus-visible { background: #0f1417; }
@@ -187,20 +186,11 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .logos li:hover svg, .logos li:focus-visible svg { fill: var(--c); transform: translateY(0); }
 .logos li:hover .lname, .logos li:focus-visible .lname { opacity: 1; transform: translateY(0); }
 .logos li:hover::before, .logos li:focus-visible::before { transform: scaleX(1); }
-@media (hover: none) { .logos svg { fill: var(--c); transform: none; } .logos .lname { opacity: 1; transform: none; color: var(--muted); } }
-@media (prefers-reduced-motion: reduce) { .logos li, .logos svg, .logos .lname, .logos li::before { transition: none; } }
-@media (max-width: 1099px) {
-  .sflow { flex-direction: column; gap: 16px; }
-  .sg { flex: none; padding-right: 0; }
-  .sg:not(:last-child)::after { display: none; }
-  .sg-l::before { content: "→ "; color: var(--lime); }
-  .sg:first-child .sg-l::before { content: ""; }
-  .sg .logos, .sg.n1 .logos, .sg.n2 .logos, .sg.n4 .logos, .sg.n6 .logos { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); border: 0; }
-  .sg .logos li { border: 1px solid var(--line); margin: 0 -1px -1px 0; }
-}
+@media (hover: none) { .logos svg { fill: var(--c); transform: none; } .logos .glyph { color: var(--c); transform: none; } .logos .lname { opacity: 1; transform: none; color: var(--muted); } }
+@media (prefers-reduced-motion: reduce) { .logos li, .logos svg, .logos .glyph, .logos .lname, .logos li::before { transition: none; } }
+@media (min-width: 561px) and (max-width: 999px) { .logos { grid-template-columns: repeat(6, 1fr); } }
 @media (max-width: 560px) {
-  .sflow { gap: 18px; }
-  .sg .logos, .sg.n1 .logos, .sg.n2 .logos, .sg.n4 .logos, .sg.n6 .logos { grid-template-columns: repeat(4, 1fr); }
+  .logos { grid-template-columns: repeat(3, 1fr); }
   .logos li { height: 76px; gap: 6px; }
   .logos svg { width: 28px; height: 28px; }
   .logos .lg-siemens svg { width: 52px; }
@@ -223,6 +213,8 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
   .case-h, .case-b > div, .case-f { padding-left: 18px; padding-right: 18px; }
 }
 .logos .lg-siemens { --c: #009999; }
+.logos .lg-opcua { --c: #2D9BD8; }
+.logos .lg-modbus { --c: #E4312B; }
 .logos .lg-python { --c: #3776AB; }
 .logos .lg-fastapi { --c: #009688; }
 .logos .lg-microsoftsqlserver { --c: #CC2927; }
@@ -236,6 +228,7 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .logos .lg-nginx { --c: #009639; }
 .logos .lg-githubactions { --c: #2088FF; }
 .logos .lg-grafana { --c: #F46800; }
+.logos .lg-loki { --c: #F46800; }
 
 .ops { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 28px; border: 1px solid var(--line); }
 .ops > div { padding: 18px 22px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 210px 1fr; gap: 14px; }
@@ -295,3 +288,40 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .legal h2 { font-size: clamp(22px, 2.6vw, 28px); line-height: 1.15; margin: 34px 0 10px; }
 .legal p { color: var(--soft); max-width: 68ch; margin: 0 0 12px; }
 .legal a { color: var(--lime); overflow-wrap: anywhere; }
+
+/* interaction layer (fx.js): reveal, spotlight, tilt, magnetic, scroll-linked timelines, active nav. html.fx is set by JS, so without JS everything stays visible */
+.fx-spot { position: relative; isolation: isolate; }
+.fx-spot::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .35s ease;
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(212, 255, 58, .075), transparent 62%); }
+.fx-spot:hover::after { opacity: 1; }
+.case, .ops > div, .st-i, .tl > div { transition: border-color .35s ease, background-color .35s ease, transform .5s cubic-bezier(.2,.7,.2,1); }
+.case:hover { border-color: #2a3238; }
+.st-i:hover h3, .tl > div:hover h3 { color: var(--lime); }
+.st-i h3, .tl h3, .ops b { transition: color .3s ease; }
+.tl > div:hover::before { border-color: var(--lime); }
+.case { transform-style: preserve-3d; }
+.fx-mag { transition: transform .45s cubic-bezier(.2,.7,.2,1); will-change: transform; }
+.nav a { position: relative; }
+.nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 1px; background: var(--lime); transform: scaleX(0); transform-origin: left; transition: transform .4s cubic-bezier(.2,.7,.2,1); }
+.nav a:hover::after, .nav a.on::after { transform: scaleX(1); }
+.nav a.on { color: var(--text); }
+html.fx .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--d, 0) * 70ms); }
+html.fx .rv.in { opacity: 1; transform: none; }
+html.fx .ln { overflow: hidden; }
+html.fx .ln > i { display: block; font-style: inherit; transform: translateY(105%); transition: transform 1s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--d, 0) * 120ms); }
+html.fx .in .ln > i, html.fx .ln.in > i { transform: none; }
+.k { background: linear-gradient(var(--lime), var(--lime)) 0 100% / 0 1px no-repeat; transition: background-size .9s cubic-bezier(.2,.7,.2,1) .25s; }
+html:not(.fx) .k, .in .k, .k.in { background-size: 100% 1px; }
+.tl { position: relative; }
+.tl::after { content: ""; position: absolute; left: -1px; top: 0; width: 1px; height: 100%; background: var(--lime); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.tline { position: relative; }
+.tline::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--lime); transform: scaleX(var(--p, 0)); transform-origin: left; pointer-events: none; }
+@media (max-width: 900px) { .tline::after { display: none; } }
+.fx-glow { position: fixed; left: 0; top: 0; width: 640px; height: 640px; margin: -320px 0 0 -320px; border-radius: 50%; pointer-events: none; z-index: 3;
+  background: radial-gradient(closest-side, rgba(212,255,58,.045), transparent); opacity: 0; transition: opacity .6s ease; mix-blend-mode: screen; }
+body.past .fx-glow.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  html.fx .rv, html.fx .ln > i { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .fx-glow, .fx-spot::after { display: none; }
+  .k { background-size: 100% 1px; transition: none; }
+}
