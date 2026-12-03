@@ -8,11 +8,14 @@ Personal site of Marco Weger, integration engineer and IT consultant. Static HTM
 
 | Path | What |
 | --- | --- |
-| `site/index.html` | The page (IT + EN in the same file, `lang-it` / `lang-en` classes) |
-| `site/styles.css` | Page layout and effects |
+| `site/index.html` | The home (IT + EN in the same file, `lang-it` / `lang-en` classes) |
+| `site/home.css`, `site/home.js` | Home layout and the 3D hero (three.js, starts after first paint; static hero without WebGL or with reduced motion) |
+| `site/su-di-me/` | "Su di me" page |
+| `site/vendor/three.min.js` | three.js r128, vendored unchanged (MIT) |
+| `site/styles.css` | Layout of privacy and 404 |
 | `site/mw.css` | MW design tokens and components, copy of `MW/Stile grafico/mw.css`. Regenerate from there, never edit colours by hand |
 | `site/boot.js` | Runs in `<head>`: restores saved language/theme before first paint, sets `html.anim` when motion is allowed |
-| `site/script.js` | Language and theme switch, copy button, scroll effects, hidden terminal |
+| `site/script.js` | Language switch, copy button, method reveal, hidden terminal (home and su-di-me) |
 | `site/fonts.css`, `site/fonts/` | Space Grotesk and JetBrains Mono, self-hosted (SIL OFL 1.1) |
 | `site/privacy.html`, `site/404.html` | Privacy notice and themed 404 |
 | `site/og.png`, `site/favicon*`, `site/apple-touch-icon.png` | Share preview and icons |

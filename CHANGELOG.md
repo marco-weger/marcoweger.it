@@ -2,6 +2,28 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning: [SemVer](https://semver.org/).
 
+## [1.3.0] - 2026-12-03
+
+New home for the launch: from "integration engineer" to IT consultant for manufacturing companies.
+
+### Added
+- New home: scroll-driven 3D hero (paper forms burn into data that lands on a live dashboard; drag to rotate, clickable machines with a detail panel), then what I do, three case studies, method, why me, background and contact. three.js r128 vendored in `site/vendor/`, Caveat font self-hosted for the handwriting. The 3D starts after first paint and only with WebGL and without reduced motion; otherwise the hero is static HTML.
+- `/su-di-me/`: booking system and MSc thesis.
+- IT and EN for every string, canvas texts included.
+- New `og.png`, title, description, JSON-LD (job title, LinkedIn URL, address).
+
+### Changed
+- Footer: address, version, privacy, GitHub, LinkedIn. LinkedIn URL is `https://www.linkedin.com/in/marco-weger/` everywhere.
+- Terminal commands updated to the new page (`cd <section>`, new `whoami`); commands for removed content dropped.
+- Privacy notice: only the language preference is stored; address added.
+- Cache-busting query bumped to `v=12`.
+
+### Removed
+- Old home (rotating phrases, portrait, work-in-progress block, light/dark toggle).
+
+### Fixed
+- A saved English preference no longer sets `lang="en"` on the Italian-only pages (privacy, 404).
+
 ## [1.2.3] - 2026-12-02
 
 ### Fixed

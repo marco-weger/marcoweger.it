@@ -2,18 +2,18 @@
 <html lang="it" data-lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Marco Weger</title>
-<meta name="description" content="Marco Weger, integration engineer e consulente IT. Il gestionale non parla con le macchine, le macchine non parlano con Excel. Io parlo con tutti e tre.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Marco Weger · Consulente IT per aziende di produzione</title>
+<meta name="description" content="Collego macchine, gestionali e strumenti d'ufficio, perché le informazioni di produzione arrivino dove servono, senza passaggi manuali.">
 <link rel="canonical" href="https://marcoweger.it/">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#07090b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marcoweger.it/">
-<meta property="og:title" content="Marco Weger · Integration engineer">
-<meta property="og:description" content="Il gestionale non parla con le macchine. Le macchine non parlano con Excel. Io parlo con tutti e tre.">
+<meta property="og:title" content="Marco Weger · Consulente IT per aziende di produzione">
+<meta property="og:description" content="Collego macchine, gestionali e strumenti d'ufficio, perché le informazioni di produzione arrivino dove servono, senza passaggi manuali.">
 <meta property="og:image" content="https://marcoweger.it/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,138 +22,243 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<link rel="preload" href="fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css?v=10">
-<link rel="stylesheet" href="mw.css?v=10">
-<link rel="stylesheet" href="styles.css?v=10">
-<script src="boot.js?v=10"></script>
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=12">
+<link rel="stylesheet" href="mw.css?v=12">
+<link rel="stylesheet" href="home.css?v=12">
+<script src="boot.js?v=12"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Marco Weger","url":"https://marcoweger.it/","email":"mailto:hello@marcoweger.it","jobTitle":"Integration Engineer & IT Consultant","image":"https://marcoweger.it/images/marco.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Politecnico di Milano"},"address":{"@type":"PostalAddress","addressLocality":"Trescore Cremasco","addressRegion":"CR","addressCountry":"IT"},"sameAs":["https://github.com/marco-weger","https://www.linkedin.com/in/marco-w-972471113/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Marco Weger","url":"https://marcoweger.it/","email":"mailto:hello@marcoweger.it","jobTitle":"Consulente IT per aziende di produzione","image":"https://marcoweger.it/images/marco.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Politecnico di Milano"},"address":{"@type":"PostalAddress","streetAddress":"Via Dugnani 8","postalCode":"26017","addressLocality":"Trescore Cremasco","addressRegion":"CR","addressCountry":"IT"},"sameAs":["https://www.linkedin.com/in/marco-weger/","https://github.com/marco-weger"]}
 </script>
 </head>
-<body class="mw">
+<body>
 <!--PAGE-START-->
+<div id="stage" aria-hidden="true"></div>
+
 <header class="top">
-  <div class="wrap top-inner">
-    <p class="mw-wordmark">Marco Weger</p>
-    <div class="build" aria-hidden="true"><span class="build-k">build</span><span class="build-bar"><i id="build-fill"></i></span><span id="build-pct" class="build-pct">0%</span></div>
-    <div class="top-actions">
-      <button id="term-toggle" class="sq" type="button" aria-controls="console" aria-expanded="false" aria-label="Apri il terminale" title="Terminale (~)">&gt;_</button>
+  <div class="top-in">
+    <a class="mark" href="#top" id="top">Marco Weger</a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#cosa"><span class="lang-it">cosa faccio</span><span class="lang-en" lang="en">what I do</span></a>
+      <a href="#lavori"><span class="lang-it">lavori</span><span class="lang-en" lang="en">work</span></a>
+      <a href="#metodo"><span class="lang-it">metodo</span><span class="lang-en" lang="en">method</span></a>
+      <a href="#percorso"><span class="lang-it">percorso</span><span class="lang-en" lang="en">background</span></a>
+      <a href="#contatti"><span class="lang-it">contatti</span><span class="lang-en" lang="en">contact</span></a>
+    </nav>
+    <div class="acts">
+      <div class="live" id="live" aria-hidden="true"><span><i class="dot"></i><b id="liveLbl">OFFLINE</b></span><span class="clk" id="clock">--:--:--</span></div>
+      <button id="term-toggle" class="sq" type="button" aria-controls="console" aria-expanded="false" aria-label="Apri il terminale" title="~">&gt;_</button>
       <button id="lang-toggle" class="sq" type="button" aria-label="EN, switch to English">EN</button>
-      <button id="theme-toggle" class="sq" type="button" aria-label="Cambia tema">
-        <svg class="ico-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-        <svg class="ico-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="8" y="8" width="8" height="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
-      </button>
     </div>
   </div>
-  <div class="scrollbar" aria-hidden="true"><i id="scroll-fill"></i></div>
 </header>
 
-<main>
+<div class="hero-wrap">
+  <section class="cap hero" id="capHero">
+    <div class="cap-in">
+      <h1><span class="lang-it">Tutta l'azienda <em>in un'unica schermata.</em></span><span class="lang-en" lang="en">The whole company <em>on a single screen.</em></span></h1>
+    </div>
+  </section>
+  <section class="cap mid" id="capMid" aria-hidden="true">
+    <div class="cap-in"><p id="midText"></p></div>
+  </section>
+  <section class="cap end" id="capEnd">
+    <div class="cap-in">
+      <h2><span class="lang-it">Una sola fonte di verità, aggiornata in real time.</span><span class="lang-en" lang="en">One source of truth, updated in real time.</span></h2>
+      <a class="cta" href="#cosa"><span class="lang-it">come lo faccio ↓</span><span class="lang-en" lang="en">how I do it ↓</span></a>
+    </div>
+  </section>
+</div>
+<div class="cue" id="cue" aria-hidden="true"><i></i></div>
+<aside class="panel" id="panel" hidden aria-live="polite">
+  <header><span id="pKind"></span><button type="button" id="pClose"><span class="lang-it">chiudi</span><span class="lang-en" lang="en">close</span></button></header>
+  <h3 id="pTitle"></h3>
+  <p class="src" id="pSrc"></p>
+  <dl id="pData"></dl>
+</aside>
 
-  <section class="hero">
+<div class="track"></div>
+<main class="content">
+
+  <section class="sec" id="cosa">
     <div class="wrap">
-      <p class="hero-tag"><span class="mw-tag lang-it">INTEGRATION ENGINEER &amp; CONSULENTE IT</span><span class="mw-tag lang-en" lang="en">INTEGRATION ENGINEER &amp; IT CONSULTANT</span></p>
-      <h1 class="name"><span class="scramble">Marco</span> <span><span class="scramble">Weger</span><i class="cursor" aria-hidden="true"></i></span></h1>
-
-      <div class="stdout hero-lines" data-seq>
-        <p class="type lang-it">Il gestionale non parla con le macchine.</p>
-        <p class="type lang-it">Le macchine non parlano con Excel.</p>
-        <p class="type lang-it">Excel non parla con nessuno.</p>
-        <p class="type punch lang-it"><mark>Io parlo con tutti e tre.</mark></p>
-        <p class="type lang-en" lang="en">Your ERP doesn't talk to your machines.</p>
-        <p class="type lang-en" lang="en">Your machines don't talk to Excel.</p>
-        <p class="type lang-en" lang="en">Excel doesn't talk to anyone.</p>
-        <p class="type punch lang-en" lang="en"><mark>I talk to all three.</mark></p>
-        <p class="hero-sub lang-it">Entro in azienda e <span class="rotator" data-words="analizzo i processi, dalla produzione all&#39;ufficio|collego gestionale, macchine e magazzino|automatizzo il lavoro che oggi si fa a mano|porto i dati delle macchine nei report di chi decide|sostituisco i file Excel con software su misura">analizzo i processi, dalla produzione all&#39;ufficio</span>.<br>Poi resto, perché qualcuno i log deve leggerli.</p>
-        <p class="hero-sub lang-en" lang="en">I walk into your company and <span class="rotator" data-words="map your processes, from the shop floor to the office|connect ERP, machines and warehouse|automate the work still done by hand|bring machine data into the reports people decide on|replace spreadsheets with software built for you">map your processes, from the shop floor to the office</span>.<br>Then I stick around, because someone has to read the logs.</p>
+      <div class="sh"><span class="lang-it">cosa faccio</span><span class="lang-en" lang="en">what I do</span></div>
+      <h2><span class="lang-it">Tantissimi dati prodotti. <em>E qualcuno che li ricopia a mano.</em></span><span class="lang-en" lang="en">Lots of data produced. <em>And someone retyping it by hand.</em></span></h2>
+      <p class="lead lang-it">Negli ultimi anni ho passato molto tempo dentro le aziende di produzione: reparti, uffici tecnici, amministrazioni, uffici commerciali, magazzini. Ho visto quasi sempre lo stesso problema: gestionali e CRM che hanno bisogno dei dati, e in mezzo fogli Excel, email e foglietti di carta.</p>
+      <p class="lead lang-en" lang="en">In recent years I've spent a lot of time inside manufacturing companies: shop floors, engineering offices, admin, sales, warehouses. Nearly always the same problem: ERPs and CRMs that need the data, and in between spreadsheets, emails and scraps of paper.</p>
+      <div class="one">
+        <p class="one-h"><span class="lang-it">È lì che lavoro:</span><span class="lang-en" lang="en">That's where I work:</span></p>
+        <ul class="arrows lang-it">
+          <li>collego macchine e impianti ai gestionali, raccolgo i dati di produzione e seguo l'interconnessione per l'iperammortamento</li>
+          <li>sostituisco i passaggi manuali con applicazioni su misura, che riducono drasticamente gli errori e migliorano la qualità dei dati</li>
+          <li>seguo il software anche dopo il rilascio, perché è con il tempo che un sistema si affina e diventa davvero utile</li>
+        </ul>
+        <ul class="arrows lang-en" lang="en">
+          <li>I connect machines and equipment to ERPs, collect production data and handle the interconnection for the Industry 4.0 tax credit</li>
+          <li>I replace manual steps with custom applications that drastically reduce errors and improve data quality</li>
+          <li>I stay with the software after release, because a system gets sharper and truly useful over time</li>
+        </ul>
+        <div class="flow big-flow lang-it"><span class="hl">macchine e impianti</span><i>→</i><span>gestionale · CRM · Excel</span><i>→</i><span class="hl">persone che decidono</span></div>
+        <div class="flow big-flow lang-en" lang="en"><span class="hl">machines and equipment</span><i>→</i><span>ERP · CRM · Excel</span><i>→</i><span class="hl">people who decide</span></div>
       </div>
+      <p class="lead after lang-it">Lavoro soprattutto con PMI manifatturiere e alimentari tra Crema, Cremona, Brescia e Bergamo.</p>
+      <p class="lead after lang-en" lang="en">I mostly work with manufacturing and food SMEs between Crema, Cremona, Brescia and Bergamo.</p>
+    </div>
+  </section>
 
-      <div class="term" data-seq>
-        <div class="term-line">
-          <span class="term-prompt">&gt;</span>
-          <a class="term-addr" href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>
-          <button class="term-copy" type="button" aria-live="polite" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button>
+  <section class="sec" id="lavori">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">lavori</span><span class="lang-en" lang="en">work</span></div>
+      <h2><span class="lang-it">Tre esempi.</span><span class="lang-en" lang="en">Three examples.</span></h2>
+
+      <article class="case">
+        <div class="case-h"><b>01</b><span class="lang-it">caseificio · due stabilimenti</span><span class="lang-en" lang="en">dairy · two plants</span><span class="st"><span class="lang-it">● in uso da anni</span><span class="lang-en" lang="en">● in use for years</span></span></div>
+        <div class="case-b">
+          <div class="lang-it">
+            <h3>Dal latte al prodotto finito, tutto tracciato</h3>
+            <p class="prob">Prima: carta, Excel e un gestionale di settore, non standard e molto personalizzato.</p>
+            <ul>
+              <li>Partiti dalla tracciabilità del prodotto finito in uscita, siamo risaliti fino all'acquisto del latte.</li>
+              <li>Tracciati produzione, stagionatura e ogni prodotto: forme, porzioni, grattugiato.</li>
+              <li>Collegati i macchinari di produzione e non solo, anche i carrelli elevatori.</li>
+              <li>Misurate le performance produttive di macchine e persone.</li>
+            </ul>
+          </div>
+          <div class="lang-en" lang="en">
+            <h3>From milk to finished product, all traced</h3>
+            <p class="prob">Before: paper, Excel and an industry-specific ERP, non-standard and heavily customised.</p>
+            <ul>
+              <li>Starting from traceability of the finished product shipped out, we worked back to the milk purchase.</li>
+              <li>Production, ageing and every product traced: wheels, portions, grated.</li>
+              <li>Production machinery and more connected, forklifts included.</li>
+              <li>Production performance of machines and people measured.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="big"><strong>1</strong><span class="lang-it">sistema per tutta la filiera, dal latte al prodotto finito</span><span class="lang-en" lang="en">system for the whole chain, from milk to finished product</span></p>
+          </div>
         </div>
-      </div>
-      <nav class="links" aria-label="Profili">
-        <a href="https://github.com/marco-weger" target="_blank" rel="noopener">github ↗</a>
-        <a href="https://www.linkedin.com/in/marco-w-972471113/" target="_blank" rel="noopener">linkedin ↗</a>
-      </nav>
-    </div>
-  </section>
+      </article>
 
-  <section id="lavori" class="wip">
-    <div class="wrap">
-      <div class="block" data-seq>
-        <p class="cmd type">$ git status</p>
-        <pre class="out"><span class="lang-it">On branch main
-Modifiche in corso:
-  modificato:   lavori/</span><span class="lang-en" lang="en">On branch main
-Changes not staged for commit:
-  modified:   projects/</span></pre>
-        <h2 class="wip-title">Work in progress<span class="spin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></h2>
-        <p class="wip-text lang-it">Qui arriveranno i lavori. Per ora sono in compilazione, e finché c'è un warning non esce niente.</p>
-        <p class="wip-text lang-en" lang="en">Projects will land here. They're still compiling, and nothing ships while there's a warning.</p>
-        <p class="wip-text dim lang-it">Nel frattempo c'è <a href="https://github.com/marco-weger" target="_blank" rel="noopener">GitHub</a>. Oppure un caffè, offro io.</p>
-        <p class="wip-text dim lang-en" lang="en">Meanwhile there's <a href="https://github.com/marco-weger" target="_blank" rel="noopener">GitHub</a>. Or a coffee, my treat.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sezione futura: progetti personali. Nascosta finché non c'è contenuto (togliere hidden per attivarla). -->
-  <section id="built" class="built" hidden>
-    <div class="wrap">
-      <p class="cmd">$ ls side-projects/</p>
-    </div>
-  </section>
-
-  <section id="chi" class="about">
-    <div class="wrap about-inner">
-      <figure class="photo-wrap">
-        <button class="photo" id="photo" type="button" aria-pressed="false" aria-label="Marco Weger">
-          <img class="photo-a" src="images/marco.jpg" alt="Marco Weger" width="600" height="800" loading="lazy" decoding="async">
-          <img class="photo-b" src="images/marco-connesso.jpg" alt="" width="600" height="800" loading="lazy" aria-hidden="true">
-        </button>
-        <figcaption class="photo-cap" aria-live="polite"><span class="cap-off"><span class="lang-it">// scollegato</span><span class="lang-en" lang="en">// unplugged</span></span><span class="cap-on"><span class="lang-it">// collegato</span><span class="lang-en" lang="en">// connected</span></span></figcaption>
-      </figure>
-      <div class="about-text" data-seq>
-        <p class="cmd type">$ whoami</p>
-        <p class="who">marco weger · <span class="lang-it">laurea magistrale in Ingegneria Informatica, Politecnico di Milano</span><span class="lang-en" lang="en">MSc in Computer Engineering, Politecnico di Milano</span></p>
-        <p class="lang-it">Dal 2017 faccio dialogare linee di produzione, gestionali e magazzini. Ogni tanto anche le persone che li usano, che è la parte difficile.</p>
-        <p class="lang-en" lang="en">Since 2017 I've been getting production lines, ERPs and warehouses to talk to each other. Now and then the people using them too, which is the hard part.</p>
-        <p class="dim lang-it">Fuori dal lavoro organizzo un festival annuale da oltre 5000 ingressi e guido due associazioni. Al confronto, una migrazione di database è rilassante.</p>
-        <p class="dim lang-en" lang="en">Outside work I run an annual festival with over 5,000 admissions and lead two associations. A database migration is relaxing by comparison.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contatti" class="contact">
-    <div class="wrap" data-seq>
-      <p class="cmd cmd--band type">$ ping marco</p>
-      <p class="contact-q lang-it"><span class="scramble-v">Hai un Excel che fa paura anche a te?</span></p>
-      <p class="contact-q lang-en" lang="en"><span class="scramble-v">Got a spreadsheet that scares even you?</span></p>
-      <p class="contact-sub lang-it">Scrivimi. Le formule non le giudico, le sistemo.</p>
-      <p class="contact-sub lang-en" lang="en">Write to me. I don't judge the formulas, I fix them.</p>
-      <div class="term term--band">
-        <div class="term-line">
-          <span class="term-prompt">&gt;</span>
-          <a class="term-addr" href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>
-          <button class="term-copy" type="button" aria-live="polite" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button>
+      <article class="case">
+        <div class="case-h"><b>02</b><span class="lang-it">rulli e mole industriali</span><span class="lang-en" lang="en">rollers and industrial grinding wheels</span><span class="st"><span class="lang-it">● in uso da anni</span><span class="lang-en" lang="en">● in use for years</span></span></div>
+        <div class="case-b">
+          <div class="lang-it">
+            <h3>Dal bilancio al preventivo del singolo pezzo</h3>
+            <p class="prob">Prima: il prezzo del pezzo si stimava a esperienza.</p>
+            <ul>
+              <li>Con lo studio commercialista del cliente abbiamo ribaltato i bilanci degli ultimi anni su ore macchina, ore uomo, energia e materiali.</li>
+              <li>Ne è uscito un costo al minuto a 4 decimali.</li>
+              <li>Da lì il preventivo del pezzo finito si costruisce partendo dalla materia prima.</li>
+            </ul>
+          </div>
+          <div class="lang-en" lang="en">
+            <h3>From the balance sheet to the quote for a single part</h3>
+            <p class="prob">Before: part prices were estimated by experience.</p>
+            <ul>
+              <li>With the client's accounting firm we reallocated the last few years' balance sheets to machine hours, labour hours, energy and materials.</li>
+              <li>The result: a cost per minute to 4 decimal places.</li>
+              <li>From there, the quote for a finished part is built starting from the raw material.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="big"><strong>4</strong><span class="lang-it">decimali sul costo al minuto</span><span class="lang-en" lang="en">decimal places on the cost per minute</span></p>
+            <p class="lbl"><span class="lang-it">modello</span><span class="lang-en" lang="en">model</span></p>
+            <div class="flow lang-it"><span>bilanci</span><i>→</i><span class="hl">costo al minuto</span><i>→</i><span>preventivo del pezzo</span></div>
+            <div class="flow lang-en" lang="en"><span>balance sheets</span><i>→</i><span class="hl">cost per minute</span><i>→</i><span>part quote</span></div>
+          </div>
         </div>
+      </article>
+
+      <article class="case">
+        <div class="case-h"><b>03</b><span class="lang-it">lavorazione materie plastiche · contoterzista</span><span class="lang-en" lang="en">plastics processing · contract manufacturer</span><span class="st"><span class="lang-it">● chiuso, in produzione</span><span class="lang-en" lang="en">● closed, in production</span></span></div>
+        <div class="case-b">
+          <div class="lang-it">
+            <h3>Un'azienda contoterzista, tutta interconnessa</h3>
+            <p class="prob">Riceve semilavorati dai clienti, li lavora e li rispedisce. I clienti vogliono sapere dove sono, in ogni momento.</p>
+            <ul>
+              <li>~15 macchine di produzione e magazzino interconnesse; 9, di 3 costruttori diversi, periziate per il credito d'imposta 4.0.</li>
+              <li>Tracciabilità del semilavorato in arrivo e in uscita, in tempo reale anche per il cliente. Validata dagli audit di più clienti.</li>
+              <li>Tracciati anche i consumabili, come mandrini e nastro adesivo.</li>
+              <li>Magazzino utensili interconnesso: chiedi guarnizioni o bulloni e vengono scaricati in automatico.</li>
+            </ul>
+          </div>
+          <div class="lang-en" lang="en">
+            <h3>A contract manufacturer, fully interconnected</h3>
+            <p class="prob">Before: receives semi-finished goods from clients, processes them and ships them back. Clients want to know where they are, at all times.</p>
+            <ul>
+              <li>~15 production and warehouse machines interconnected; 9, from 3 different makers, certified for the Industry 4.0 tax credit.</li>
+              <li>Traceability of semi-finished goods in and out, in real time for the client too. Validated by audits from several clients.</li>
+              <li>Consumables traced too, such as mandrels and adhesive tape.</li>
+              <li>Interconnected tool store: ask for seals or bolts and they are booked out of stock automatically.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="big"><strong>~3-4 → ~0</strong><span class="lang-it">giorni al mese di fermi e blocchi, nell'ultimo anno</span><span class="lang-en" lang="en">days a month of stoppages and blocks, over the last year</span></p>
+            <p class="kv"><span class="lang-it">credito d'imposta ottenuto</span><span class="lang-en" lang="en">tax credit obtained</span></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="metodo">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">metodo</span><span class="lang-en" lang="en">method</span></div>
+      <h2><span class="lang-it">Prima, durante, <em>dopo</em>.</span><span class="lang-en" lang="en">Before, during, <em>after</em>.</span></h2>
+      <div class="pipe" id="pipe">
+        <div><h3 class="lang-it">Audit</h3><h3 class="lang-en" lang="en">Audit</h3><p class="lang-it">Una giornata in azienda per trovare il collo di bottiglia più costoso, in soldi o in tempo.</p><p class="lang-en" lang="en">One day on site to find the most expensive bottleneck, in money or time.</p><span class="gate"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></span></div>
+        <div><h3 class="lang-it">Proposta</h3><h3 class="lang-en" lang="en">Proposal</h3><p class="lang-it">Entro una settimana: analisi, costi, risultato atteso.</p><p class="lang-en" lang="en">Within a week: analysis, costs, expected result.</p><span class="gate"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></span></div>
+        <div><h3 class="lang-it">Realizzazione</h3><h3 class="lang-en" lang="en">Delivery</h3><p class="lang-it">Sviluppo, collaudo con te protagonista, rilascio. Massima attenzione a dati e sicurezza.</p><p class="lang-en" lang="en">Development, testing with you at the centre, release. Full attention to data and security.</p><span class="gate">dev · test · prod</span></div>
+        <div><h3 class="lang-it">Assistenza</h3><h3 class="lang-en" lang="en">Support</h3><p class="lang-it">Guardiamo i dati insieme: se l'obiettivo era −20 %, verifichiamo che sia davvero −20 %.</p><p class="lang-en" lang="en">We look at the data together: if the goal was −20 %, we check it really is −20 %.</p><span class="gate"><span class="lang-it">dopo</span><span class="lang-en" lang="en">after</span></span></div>
       </div>
     </div>
   </section>
 
+  <section class="sec" id="perche">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">perché io</span><span class="lang-en" lang="en">why me</span></div>
+      <div class="ops">
+        <div><b><span class="lang-it">dal 2017</span><span class="lang-en" lang="en">since 2017</span></b><span><span class="lang-it">integrazioni industriali, a 28 anni.</span><span class="lang-en" lang="en">industrial integration, at 28.</span></span></div>
+        <div><b><span class="lang-it">~100+ macchine</span><span class="lang-en" lang="en">~100+ machines</span></b><span><span class="lang-it">collegate, ~80 % via OPC UA.</span><span class="lang-en" lang="en">connected, ~80 % via OPC UA.</span></span></div>
+        <div><b><span class="lang-it">~20-30 aziende</span><span class="lang-en" lang="en">~20-30 companies</span></b><span><span class="lang-it">alimentare e caseario, plastica, cosmetica, gomma, meccanica, logistica, edilizia, artigianato.</span><span class="lang-en" lang="en">food and dairy, plastics, cosmetics, rubber, mechanical engineering, logistics, construction, crafts.</span></span></div>
+        <div><b><span class="lang-it">il tuo IT interno</span><span class="lang-en" lang="en">your in-house IT</span></b><span><span class="lang-it">Un punto unico verso tutti i sistemi che hai e che metterai: software, macchine, il resto.</span><span class="lang-en" lang="en">One point of contact for every system you have and will add: software, machines, the rest.</span></span></div>
+      </div>
+      <p class="stackline"><b>stack</b> Python · FastAPI · PHP · Java · SQL Server · MySQL · MongoDB · OPC UA · Modbus · Siemens S7 · REST API · Docker · Kubernetes · Grafana</p>
+    </div>
+  </section>
+
+  <section class="sec" id="percorso">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">percorso</span><span class="lang-en" lang="en">background</span></div>
+      <h2><span class="lang-it">Laurea magistrale in Ingegneria Informatica, Politecnico di Milano.</span><span class="lang-en" lang="en">MSc in Computer Engineering, Politecnico di Milano.</span></h2>
+      <div class="tl">
+        <div><span class="y">2017 – 2025</span><h3 class="lang-it">Fondo il reparto sviluppo di un system integrator</h3><h3 class="lang-en" lang="en">I founded the development team of a system integrator</h3><p class="lang-it">Industria 4.0, MES, integrazioni, analisi funzionale, offerte.</p><p class="lang-en" lang="en">Industry 4.0, MES, integration, functional analysis, quotes.</p></div>
+        <div><span class="y">2020 · 2024</span><h3 class="lang-it">Laurea triennale e magistrale</h3><h3 class="lang-en" lang="en">BSc and MSc</h3><p class="lang-it">Politecnico di Milano. Entrambe lavorando part-time, ~5 ore al giorno.</p><p class="lang-en" lang="en">Politecnico di Milano. Both while working part-time, ~5 hours a day.</p></div>
+        <div><span class="y">2025 – 2026</span><h3 class="lang-it">Consulente per una multinazionale della logistica</h3><h3 class="lang-en" lang="en">Consultant for a multinational logistics company</h3><p class="lang-it">Fulfillment e-commerce su quattro continenti. Picchi di ~10.000 ordini al giorno per magazzino. Refactor dell'integrazione di rilascio ordini: ~70 % di chiamate API in meno.</p><p class="lang-en" lang="en">E-commerce fulfilment across four continents. Peaks of ~10,000 orders a day per warehouse. Refactor of the order-release integration: ~70 % fewer API calls.</p></div>
+        <div class="now"><span class="y">2026</span><h3 class="lang-it">Libero professionista</h3><h3 class="lang-en" lang="en">Freelance</h3><p class="lang-it">Consulente IT per aziende di produzione.</p><p class="lang-en" lang="en">IT consultant for manufacturing companies.</p></div>
+      </div>
+      <a class="cta" href="su-di-me/"><span class="lang-it">curiosità su di me →</span><span class="lang-en" lang="en">a bit more about me →</span></a>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contatti">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">contatti</span><span class="lang-en" lang="en">contact</span></div>
+      <h2><span class="lang-it">Un reparto che vive di copia e incolla? <em>Facciamo due chiacchiere.</em></span><span class="lang-en" lang="en">A department living on copy and paste? <em>Let's have a chat.</em></span></h2>
+      <p class="lead"><span class="lang-it">Scrivimi. Il caffè lo offro io.</span><span class="lang-en" lang="en">Write to me. Coffee's on me.</span></p>
+      <div class="mail"><a href="mailto:hello@marcoweger.it">hello@marcoweger.it</a><button type="button" class="copy" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button></div>
+      <div class="links"><a href="https://www.linkedin.com/in/marco-weger/" target="_blank" rel="noopener">linkedin ↗</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github ↗</a></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Marco Weger · P.IVA 01866180191 · Via Dugnani 8, 26017 Trescore Cremasco (CR)</span>
+    <span class="foot-ver">v0.0.0-dev · 0000000</span>
+    <span class="foot-links"><a href="privacy.html">privacy</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/marco-weger/" target="_blank" rel="noopener">linkedin</a></span>
+  </footer>
 </main>
 
-<footer class="mw-band mw-band--footer foot">
-  <span>© 2026 <b>Marco Weger</b> · Trescore Cremasco (CR) · P.IVA 01866180191 · C.F. WGRMRC98B10D142X</span>
-  <span class="foot-ver">v0.0.0-dev · 0000000</span>
-  <span class="foot-hint lang-it">premi ~ per il terminale</span><span class="foot-hint lang-en" lang="en">press ~ for the terminal</span>
-  <span class="foot-links"><a href="privacy.html">privacy</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/marco-w-972471113/" target="_blank" rel="noopener">linkedin</a></span>
-</footer>
 <div id="console" class="console" role="region" aria-label="Terminale" hidden>
   <div class="console-head"><span>marco@weger: ~</span><button id="console-close" class="console-x" type="button" aria-label="Chiudi">esc</button></div>
   <div id="console-out" class="console-out" aria-live="polite"></div>
@@ -164,6 +269,7 @@ Changes not staged for commit:
 </div>
 <canvas id="rain" class="rain" hidden></canvas>
 <!--PAGE-END-->
-<script src="script.js?v=10"></script>
+<script src="script.js?v=12" defer></script>
+<script src="home.js?v=12" defer></script>
 </body>
 </html>
