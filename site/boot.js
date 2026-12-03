@@ -4,8 +4,7 @@
 (function () {
   var d = document.documentElement;
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
-  // Only bilingual pages carry data-lang; the others (privacy, 404, fabbrica) are Italian only and keep lang="it".
-  if (get('portfolio-lang') === 'en' && d.hasAttribute('data-lang')) { d.lang = 'en'; d.setAttribute('data-lang', 'en'); }
+  if (get('portfolio-lang') === 'en') { d.lang = 'en'; d.setAttribute('data-lang', 'en'); }
   var theme = get('portfolio-theme');
   if (theme === 'dark' || theme === 'light') d.setAttribute('data-theme', theme);
   // R-001: environment band outside prod only. Static site, so the environment comes from the host name.
