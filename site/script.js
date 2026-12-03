@@ -43,6 +43,32 @@
     });
   });
 
+  /* ---------- "su di me" round trip: back to the same point of the home, not the top ----------
+     The offset is stored relative to the content sections, so it holds whether or not the 3D story
+     (which adds a tall scroll track above them) is running. sessionStorage can throw: then it's a plain link. */
+  var KEY = 'mwScroll', content = document.querySelector('main.content');
+  function ss(op, v) { try { return op === 'get' ? sessionStorage.getItem(KEY) : op === 'set' ? sessionStorage.setItem(KEY, v) : sessionStorage.removeItem(KEY); } catch (e) { return null; } }
+  var toAbout = $('toAbout');
+  if (toAbout && content) toAbout.addEventListener('click', function () { ss('set', String(Math.round(scrollY - content.offsetTop))); });
+  if (content) {
+    var saved = ss('get');
+    if (saved !== null) {
+      ss('del');
+      try { history.scrollRestoration = 'manual'; } catch (e) {}
+      var back = function () { scrollTo(0, content.offsetTop + Number(saved)); };
+      back(); addEventListener('load', back);
+    }
+    // page restored from the back/forward cache: it is already in place, just drop the stored offset
+    addEventListener('pageshow', function (e) { if (e.persisted) ss('del'); });
+  }
+  var backLink = $('back');
+  if (backLink) backLink.addEventListener('click', function (e) {
+    var ref = '';
+    try { ref = new URL(document.referrer).origin === location.origin ? new URL(document.referrer).pathname : ''; } catch (err) {}
+    if (ss('get') !== null && (ref === '/' || ref === '/index.html') && history.length > 1) { e.preventDefault(); history.back(); }
+    else ss('del');   // plain link to /#percorso: let the anchor decide, not a stale offset
+  });
+
   /* ---------- method pipeline: lime bars run in when it scrolls into view ---------- */
   var pipe = $('pipe');
   if (pipe && html.classList.contains('anim')) {

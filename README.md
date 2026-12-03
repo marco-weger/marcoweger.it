@@ -51,3 +51,8 @@ When a CSS/JS file changes, bump the `?v=` query on every page that links it (ca
 
 1. Update `VERSION` and `CHANGELOG.md`.
 2. Merge into `prod` and tag `vX.Y.Z`.
+
+## Credits
+
+- Stack logos on the home: [Simple Icons](https://simpleicons.org/) (CC0), inlined as SVG. The marks belong to their respective owners.
+- three.js r128 (MIT), Space Grotesk, JetBrains Mono and Caveat (SIL OFL), all self-hosted.
