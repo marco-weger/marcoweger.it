@@ -136,7 +136,7 @@
   var cmds = {
     help: function () { print(t('comandi: whoami, ls, cd <sezione>, cat caffe.txt, matrix, sudo assumimi, hal, stacca, 42, fuori-orario, clear, exit', 'commands: whoami, ls, cd <section>, cat caffe.txt, matrix, sudo hire-me, hal, stacca, 42, off-hours, clear, exit')); },
     whoami: function () { print(t('marco weger. consulente IT per aziende di produzione. collego macchine, gestionali e strumenti d’ufficio, dal 2017.', 'marco weger. IT consultant for manufacturing companies. I connect machines, ERPs and office tools, since 2017.')); },
-    ls: function () { print(t('cosa-faccio/  lavori/  metodo/  percorso/  contatti/  caffe.txt', 'what-i-do/  work/  method/  background/  contact/  caffe.txt')); },
+    ls: function () { print(t('il-problema/  lavori/  metodo/  percorso/  contatti/  caffe.txt', 'the-problem/  work/  method/  background/  contact/  caffe.txt')); },
     'cat caffe.txt': function () { print(t('Offro io. hello@marcoweger.it', 'My treat. hello@marcoweger.it'), 'hl'); },
     matrix: async function () { print('Wake up, Neo...', 'hl'); await rain(3200); print(t('Segui il coniglio bianco: hello@marcoweger.it', 'Follow the white rabbit: hello@marcoweger.it')); },
     'sudo assumimi': function () { print('[sudo] password: ********'); print(t('Permesso concesso. Scrivi a hello@marcoweger.it', 'Permission granted. Write to hello@marcoweger.it'), 'hl'); },
@@ -159,7 +159,7 @@
     clear: function () { out.textContent = ''; },
     exit: function () { print('Hasta la vista, baby.', 'hl'); setTimeout(closeCon, 900); }
   };
-  var CD = { 'cosa-faccio': '#cosa', 'what-i-do': '#cosa', lavori: '#lavori', work: '#lavori', metodo: '#metodo', method: '#metodo', percorso: '#percorso', background: '#percorso', contatti: '#contatti', contact: '#contatti' };
+  var CD = { 'il-problema': '#cosa', 'the-problem': '#cosa', 'cosa-faccio': '#cosa', 'what-i-do': '#cosa', lavori: '#lavori', work: '#lavori', metodo: '#metodo', method: '#metodo', percorso: '#percorso', background: '#percorso', contatti: '#contatti', contact: '#contatti' };
   Object.keys(CD).forEach(function (k) { cmds['cd ' + k] = function () { go(CD[k]); }; });
   cmds['sudo hire-me'] = cmds['sudo assumimi']; cmds.aiuto = cmds.help; cmds['off-hours'] = cmds['fuori-orario']; cmds.hobby = cmds['fuori-orario']; cmds['cat coffee.txt'] = cmds['cat caffe.txt'];
   // Like a real shell: Up/Down walk the history, Tab completes a command name.

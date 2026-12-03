@@ -398,10 +398,8 @@
   addEventListener("scroll", readScroll, { passive: true });
 
   // ---------- live ticking (digital only: paper never updates itself) ----------
-  var clockEl = document.getElementById("clock"), liveEl = document.getElementById("live"), liveLbl = document.getElementById("liveLbl");
   var digitalOn = false, scrMode = "off", bootT = 0, BOOT = 1.3;
   setInterval(function () {
-    clockEl.textContent = new Date().toLocaleTimeString(LOC());
     if (scrMode !== "live" || past || document.hidden) return;
     var add = 0;
     MACH.forEach(function (d) { if (d.stato !== "fermo" && Math.random() < 0.5) { var n = ri(1, 6); d.pz += n; add += n; } });
@@ -497,7 +495,6 @@
     if (scrMode === "live" || scrMode === "dash") drawScreen("dash", 1);
     fillPanel();
     midText.textContent = caption(prog);
-    clockEl.textContent = new Date().toLocaleTimeString(LOC());
   });
 
   // ---------- frame ----------
@@ -604,8 +601,6 @@
     capMid.style.opacity = String(band(p, 0.09, 0.12, 0.8, 0.84));
     capEnd.style.opacity = String(clamp((p - 0.80) / 0.05));
     capEnd.style.pointerEvents = p > 0.84 ? "auto" : "none";
-    liveEl.classList.toggle("on", digitalOn);
-    liveLbl.textContent = digitalOn ? "LIVE" : "OFFLINE";
 
     renderer.render(scene, cam);
   }
@@ -619,7 +614,7 @@
   var started = false;
   function go() {
     if (started) return; started = true;
-    drawPapers(); drawBrand(); clockEl.textContent = new Date().toLocaleTimeString(LOC());
+    drawPapers(); drawBrand();
     resize(); readScroll(); frame();
   }
   // textures need the fonts (Caveat for handwriting); draw once they are in, or after 1.8 s anyway

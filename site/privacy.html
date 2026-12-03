@@ -1,41 +1,59 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0b0b0b">
+<title>Privacy · Marco Weger</title>
+<meta name="description" content="Informativa privacy di marcoweger.it: nessun cookie, nessuna analisi, nessuna profilazione.">
+<link rel="canonical" href="https://marcoweger.it/privacy.html">
+<meta name="theme-color" content="#07090b">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Informativa privacy di marcoweger.it: niente cookie, niente analisi, niente risorse di terzi.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="stylesheet" href="/fonts.css?v=12">
 <link rel="stylesheet" href="/mw.css?v=12">
-<link rel="stylesheet" href="/styles.css?v=12">
+<link rel="stylesheet" href="/home.css?v=12">
 <script src="/boot.js?v=12"></script>
-<title>Privacy · Marco Weger</title>
-<link rel="canonical" href="https://marcoweger.it/privacy.html">
 </head>
-<body class="mw">
-<header class="top"><div class="wrap top-inner"><a href="/" class="mw-wordmark">Marco Weger</a></div></header>
-<main class="wip legal">
-  <div class="wrap">
-    <p class="cmd">$ cat privacy.txt</p>
-    <h1 class="wip-title">Privacy</h1>
-    <p>Versione breve: questo sito non usa cookie, non ha moduli di contatto, non usa strumenti di analisi e non carica risorse da altri siti, nemmeno i font.</p>
-    <h2>Titolare</h2>
-    <p>Marco Weger, Via Dugnani 8, 26017 Trescore Cremasco (CR), P.IVA 01866180191, C.F. WGRMRC98B10D142X. Contatto: hello@marcoweger.it</p>
-    <h2>Dati di navigazione</h2>
-    <p>Il sito è ospitato su GitHub Pages (GitHub Inc.). Come ogni server, GitHub registra in automatico dati tecnici della visita, tra cui l'indirizzo IP, per sicurezza e funzionamento del servizio. Io non ho accesso a questi dati. Dettagli nell'<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">informativa di GitHub</a>.</p>
-    <h2>Preferenze salvate nel browser</h2>
-    <p>La lingua scelta (italiano o inglese) viene salvata solo nel tuo browser (localStorage), serve a ricordarla alla visita successiva e non viene inviata a nessuno. Puoi cancellarla dalle impostazioni del browser.</p>
-    <h2>Se mi scrivi</h2>
-    <p>Uso il tuo indirizzo email e il contenuto del messaggio solo per risponderti ed eventualmente preparare un preventivo. Non li cedo a terzi. Li conservo per il tempo necessario a gestire la richiesta o il rapporto di lavoro che ne nasce.</p>
-    <h2>I tuoi diritti</h2>
-    <p>Puoi chiedere in ogni momento accesso, rettifica o cancellazione dei tuoi dati scrivendo a hello@marcoweger.it, e hai diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
-    <p class="links"><a href="/">cd ~</a></p>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="mark" href="/">Marco Weger</a>
+    <div class="acts">
+      <a class="back" href="/">← home</a>
+      <button id="lang-toggle" class="sq" type="button" aria-label="EN, switch to English">EN</button>
+    </div>
   </div>
+</header>
+<main class="page legal">
+  <h1>Privacy</h1>
+
+  <h2><span class="lang-it">Titolare</span><span class="lang-en" lang="en">Data controller</span></h2>
+  <p>Marco Weger, Via Dugnani 8, 26017 Trescore Cremasco (CR), P.IVA 01866180191, <a href="mailto:hello@marcoweger.it">hello@marcoweger.it</a></p>
+
+  <h2><span class="lang-it">Dati di navigazione</span><span class="lang-en" lang="en">Browsing data</span></h2>
+  <p class="lang-it">Il sito è ospitato su GitHub Pages (GitHub Inc., USA). GitHub tratta come titolare autonomo i dati tecnici della visita, per esempio l'indirizzo IP, per la sicurezza e il funzionamento del servizio. Il trasferimento verso gli USA avviene secondo le garanzie descritte nell'<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">informativa di GitHub</a>. Base giuridica: legittimo interesse alla sicurezza del sito (art. 6.1.f GDPR). Io non ho accesso a questi dati.</p>
+  <p class="lang-en" lang="en">The site is hosted on GitHub Pages (GitHub Inc., USA). GitHub processes technical data about the visit, such as the IP address, as an independent controller, for the security and operation of the service. Transfers to the USA follow the safeguards described in <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>. Legal basis: legitimate interest in the security of the site (Art. 6(1)(f) GDPR). I have no access to this data.</p>
+
+  <h2><span class="lang-it">Preferenze nel browser</span><span class="lang-en" lang="en">Preferences in your browser</span></h2>
+  <p class="lang-it">La lingua scelta è salvata nel tuo browser (localStorage). È uno strumento tecnico necessario, quindi non serve il consenso (Linee guida del Garante sui cookie, 10/06/2021). Nessun cookie, nessuna analisi, nessuna profilazione.</p>
+  <p class="lang-en" lang="en">The language you choose is stored in your browser (localStorage). It is a strictly necessary technical tool, so no consent is needed (Italian Data Protection Authority cookie guidelines, 10 June 2021). No cookies, no analytics, no profiling.</p>
+
+  <h2><span class="lang-it">Se mi scrivi</span><span class="lang-en" lang="en">If you write to me</span></h2>
+  <p class="lang-it">Uso il tuo indirizzo email e il contenuto del messaggio per risponderti e, se lo chiedi, per preparare un'offerta. Base giuridica: misure precontrattuali (art. 6.1.b GDPR) e legittimo interesse a rispondere (art. 6.1.f). Conservazione: fino a 24 mesi se non nasce un rapporto di lavoro; in caso di incarico, per i tempi previsti dagli obblighi fiscali. Nessuna cessione a terzi, nessun processo decisionale automatizzato. Fornire i dati è facoltativo.</p>
+  <p class="lang-en" lang="en">I use your email address and the content of your message to reply and, if you ask, to prepare a quote. Legal basis: pre-contractual measures (Art. 6(1)(b) GDPR) and legitimate interest in replying (Art. 6(1)(f)). Retention: up to 24 months if no working relationship follows; if you hire me, for as long as tax obligations require. No disclosure to third parties, no automated decision-making. Providing the data is optional.</p>
+
+  <h2><span class="lang-it">I tuoi diritti</span><span class="lang-en" lang="en">Your rights</span></h2>
+  <p class="lang-it">Puoi chiedere accesso, rettifica, cancellazione, limitazione, portabilità e opposizione (artt. 15-21 GDPR) scrivendo a <a href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>. Puoi proporre reclamo al <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
+  <p class="lang-en" lang="en">You can ask for access, rectification, erasure, restriction, portability and objection (Arts. 15-21 GDPR) by writing to <a href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>. You can lodge a complaint with the <a href="https://www.garanteprivacy.it/" target="_blank" rel="noopener">Italian Data Protection Authority (Garante per la protezione dei dati personali)</a>.</p>
+
+  <p class="ref"><span class="lang-it">Ultimo aggiornamento: 03/12/2026</span><span class="lang-en" lang="en">Last updated: 3 December 2026</span></p>
 </main>
-<footer class="mw-band mw-band--footer foot"><span>© 2026 <b>Marco Weger</b> · P.IVA 01866180191 · Via Dugnani 8, 26017 Trescore Cremasco (CR)</span><span>ultimo aggiornamento: 03/12/2026</span></footer>
+<footer class="foot">
+  <span>© 2026 Marco Weger · P.IVA 01866180191 · Via Dugnani 8, 26017 Trescore Cremasco (CR)</span>
+  <span class="foot-links"><a href="/privacy.html">privacy</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/marco-weger/" target="_blank" rel="noopener">linkedin</a></span>
+</footer>
+<script src="/script.js?v=12" defer></script>
 </body>
 </html>

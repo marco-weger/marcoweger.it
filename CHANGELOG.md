@@ -17,7 +17,8 @@ New home for the launch: from "integration engineer" to IT consultant for manufa
 ### Changed
 - Footer: address, version, privacy, GitHub, LinkedIn. LinkedIn URL is `https://www.linkedin.com/in/marco-weger/` everywhere.
 - Terminal commands updated to the new page (`cd <section>`, new `whoami`); commands for removed content dropped.
-- Privacy notice: only the language preference is stored; address added.
+- Privacy notice rewritten, in IT and EN, on the new layout: controller, browsing data (GitHub Pages as independent controller, legal basis), language preference in localStorage (no consent needed), emails (legal basis, retention), rights and complaint to the Garante. Tax code removed.
+- Top bar: LIVE / OFFLINE pill and clock removed.
 - Cache-busting query bumped to `v=12`.
 
 ### Removed

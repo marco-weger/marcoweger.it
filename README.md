@@ -12,7 +12,7 @@ Personal site of Marco Weger, integration engineer and IT consultant. Static HTM
 | `site/home.css`, `site/home.js` | Home layout and the 3D hero (three.js, starts on the first gesture; static hero without WebGL or with reduced motion) |
 | `site/su-di-me/` | "Su di me" page |
 | `site/vendor/three.min.js` | three.js r128, vendored unchanged (MIT) |
-| `site/styles.css` | Layout of privacy and 404 |
+| `site/styles.css` | Layout of the 404 page |
 | `site/mw.css` | MW design tokens and components, copy of `MW/Stile grafico/mw.css`. Regenerate from there, never edit colours by hand |
 | `site/boot.js` | Runs in `<head>`: restores saved language/theme before first paint, sets `html.anim` when motion is allowed |
 | `site/script.js` | Language switch, copy button, method reveal, hidden terminal (home and su-di-me) |
