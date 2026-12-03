@@ -130,12 +130,15 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 /* v13 content: intro, services, before/after cases, three-phase method, stack logos */
 .intro { padding-top: 120px; padding-bottom: 20px; }
 .kicker-k { font-family: var(--mono); font-size: 14px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--lime); margin: 0 0 18px; }
-.statement { font-size: clamp(40px, 6.2vw, 84px); line-height: 1.02; letter-spacing: -1.6px; font-weight: 700; margin: 0; max-width: 18ch; text-wrap: balance; }
+.statement { font-size: clamp(40px, 6.2vw, 84px); line-height: 1.02; letter-spacing: -1.6px; font-weight: 700; margin: 0; text-wrap: balance; }
+.ln { display: block; }
+.content h2:has(.ln) { max-width: none; }
+.k { color: var(--lime); font-weight: 600; }
 .statement em { font-style: normal; background: var(--lime); color: var(--on-lime); padding: 0 .1em; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); }
 .three > div { padding: 28px 26px 30px; border-right: 1px solid var(--line); }
 .three > div:last-child { border-right: 0; }
-.three .n { font-family: var(--mono); font-size: 14px; color: var(--lime); letter-spacing: 2px; }
+.three .n { font-family: var(--mono); font-size: 14px; color: var(--lime); letter-spacing: 2px; text-transform: uppercase; }
 .three h3 { font-size: 27px; line-height: 1.15; margin: 10px 0; }
 .three p { margin: 0; color: var(--soft); }
 .case-b > div { padding: 20px 26px; min-width: 0; }
@@ -173,7 +176,6 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .logos { display: flex; flex-wrap: wrap; gap: 22px 28px; list-style: none; margin: 0; padding: 0; }
 .logos svg { width: 34px; height: 34px; fill: var(--soft); transition: fill .2s; display: block; }
 .logos li:hover svg { fill: var(--c); }
-.proto { margin: 18px 0 0; font-family: var(--mono); font-size: 14px; color: var(--muted); }
 @media (max-width: 900px) {
   .tline { grid-template-columns: 1fr; gap: 26px; }
   .ph-row { border-left: 1px solid var(--line); grid-auto-flow: row; }
@@ -197,15 +199,18 @@ html.webgl .content::before { content: ""; position: absolute; left: 0; right: 0
 .logos .lg-openjdk { --c: #000000; }
 .logos .lg-mysql { --c: #4479A1; }
 .logos .lg-mongodb { --c: #47A248; }
-.logos .lg-docker { --c: #2496ED; }
-.logos .lg-kubernetes { --c: #326CE5; }
-.logos .lg-grafana { --c: #F46800; }
-.logos .lg-nginx { --c: #009639; }
-.logos .lg-htmx { --c: #3366CC; }
-.logos .lg-alpinejs { --c: #8BC0D0; }
-.logos .lg-threejs { --c: #000000; }
 .logos .lg-clickhouse { --c: #FFCC01; }
 .logos .lg-elasticsearch { --c: #005571; }
+.logos .lg-siemens { --c: #009999; }
+.logos .lg-openapiinitiative { --c: #6BA539; }
+.logos .lg-docker { --c: #2496ED; }
+.logos .lg-kubernetes { --c: #326CE5; }
+.logos .lg-nginx { --c: #009639; }
+.logos .lg-grafana { --c: #F46800; }
+.logos .lg-gitea { --c: #609926; }
+.logos .lg-githubactions { --c: #2088FF; }
+.logos .lg-htmx { --c: #3366CC; }
+.logos .lg-threejs { --c: #000000; }
 
 .ops { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 28px; border: 1px solid var(--line); }
 .ops > div { padding: 18px 22px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 210px 1fr; gap: 14px; }
