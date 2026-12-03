@@ -2,18 +2,18 @@
 <html lang="it" data-lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Marco Weger</title>
-<meta name="description" content="Marco Weger, integration engineer e consulente IT. Il gestionale non parla con le macchine, le macchine non parlano con Excel. Io parlo con tutti e tre.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Marco Weger · Consulente IT per aziende di produzione</title>
+<meta name="description" content="Collego macchine, gestionali e strumenti d'ufficio, perché le informazioni di produzione arrivino dove servono, senza passaggi manuali.">
 <link rel="canonical" href="https://marcoweger.it/">
-<meta name="theme-color" content="#0b0b0b">
+<meta name="theme-color" content="#07090b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marcoweger.it/">
-<meta property="og:title" content="Marco Weger · Integration engineer">
-<meta property="og:description" content="Il gestionale non parla con le macchine. Le macchine non parlano con Excel. Io parlo con tutti e tre.">
+<meta property="og:title" content="Marco Weger · Consulente IT per aziende di produzione">
+<meta property="og:description" content="Collego macchine, gestionali e strumenti d'ufficio, perché le informazioni di produzione arrivino dove servono, senza passaggi manuali.">
 <meta property="og:image" content="https://marcoweger.it/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,138 +22,213 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<link rel="preload" href="fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/space-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css?v=10">
-<link rel="stylesheet" href="mw.css?v=10">
-<link rel="stylesheet" href="styles.css?v=10">
-<script src="boot.js?v=10"></script>
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=12">
+<link rel="stylesheet" href="mw.css?v=12">
+<link rel="stylesheet" href="home.css?v=12">
+<script src="boot.js?v=12"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Marco Weger","url":"https://marcoweger.it/","email":"mailto:hello@marcoweger.it","jobTitle":"Integration Engineer & IT Consultant","image":"https://marcoweger.it/images/marco.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Politecnico di Milano"},"address":{"@type":"PostalAddress","addressLocality":"Trescore Cremasco","addressRegion":"CR","addressCountry":"IT"},"sameAs":["https://github.com/marco-weger","https://www.linkedin.com/in/marco-w-972471113/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Marco Weger","url":"https://marcoweger.it/","email":"mailto:hello@marcoweger.it","jobTitle":"Consulente IT per aziende di produzione","image":"https://marcoweger.it/images/marco.jpg","alumniOf":{"@type":"CollegeOrUniversity","name":"Politecnico di Milano"},"address":{"@type":"PostalAddress","streetAddress":"Via Dugnani 8","postalCode":"26017","addressLocality":"Trescore Cremasco","addressRegion":"CR","addressCountry":"IT"},"sameAs":["https://www.linkedin.com/in/marco-weger/","https://github.com/marco-weger"]}
 </script>
 </head>
-<body class="mw">
+<body>
 <!--PAGE-START-->
+<div id="stage" aria-hidden="true"></div>
+
 <header class="top">
-  <div class="wrap top-inner">
-    <p class="mw-wordmark">Marco Weger</p>
-    <div class="build" aria-hidden="true"><span class="build-k">build</span><span class="build-bar"><i id="build-fill"></i></span><span id="build-pct" class="build-pct">0%</span></div>
-    <div class="top-actions">
-      <button id="term-toggle" class="sq" type="button" aria-controls="console" aria-expanded="false" aria-label="Apri il terminale" title="Terminale (~)">&gt;_</button>
+  <div class="top-in">
+    <a class="mark" href="#top" id="top">Marco Weger</a>
+    <nav class="nav" aria-label="Sezioni">
+      <a href="#cosa"><span class="lang-it">il problema</span><span class="lang-en" lang="en">the problem</span></a>
+      <a href="#lavori"><span class="lang-it">lavori</span><span class="lang-en" lang="en">work</span></a>
+      <a href="#metodo"><span class="lang-it">metodo</span><span class="lang-en" lang="en">method</span></a>
+      <a href="#percorso"><span class="lang-it">percorso</span><span class="lang-en" lang="en">background</span></a>
+      <a href="#contatti"><span class="lang-it">contatti</span><span class="lang-en" lang="en">contact</span></a>
+    </nav>
+    <div class="acts">
+      <button id="term-toggle" class="sq" type="button" aria-controls="console" aria-expanded="false" aria-label="Apri il terminale" title="~">&gt;_</button>
       <button id="lang-toggle" class="sq" type="button" aria-label="EN, switch to English">EN</button>
-      <button id="theme-toggle" class="sq" type="button" aria-label="Cambia tema">
-        <svg class="ico-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-        <svg class="ico-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"><rect x="8" y="8" width="8" height="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
-      </button>
     </div>
   </div>
-  <div class="scrollbar" aria-hidden="true"><i id="scroll-fill"></i></div>
 </header>
 
-<main>
+<div class="hero-wrap">
+  <section class="cap hero" id="capHero">
+    <div class="cap-in">
+      <h1><span class="lang-it">Tutta l'azienda <em>in un'unica schermata.</em></span><span class="lang-en" lang="en">The whole company <em>on a single screen.</em></span></h1>
+    </div>
+  </section>
+  <section class="cap mid" id="capMid" aria-hidden="true">
+    <div class="cap-in"><p id="midText"></p></div>
+  </section>
+  <section class="cap end" id="capEnd">
+    <div class="cap-in">
+      <h2><span class="lang-it">Una sola fonte di verità, aggiornata in real time.</span><span class="lang-en" lang="en">One source of truth, updated in real time.</span></h2>
+      <a class="cta" href="#intro"><span class="lang-it">come lo faccio ↓</span><span class="lang-en" lang="en">how I do it ↓</span></a>
+    </div>
+  </section>
+</div>
+<div class="cue" id="cue" aria-hidden="true"><i></i></div>
+<aside class="panel" id="panel" hidden aria-live="polite">
+  <header><span id="pKind"></span><button type="button" id="pClose"><span class="lang-it">chiudi</span><span class="lang-en" lang="en">close</span></button></header>
+  <h3 id="pTitle"></h3>
+  <p class="src" id="pSrc"></p>
+  <dl id="pData"></dl>
+</aside>
 
-  <section class="hero">
+<div class="track"></div>
+<main class="content">
+
+  <section class="sec intro" id="intro">
     <div class="wrap">
-      <p class="hero-tag"><span class="mw-tag lang-it">INTEGRATION ENGINEER &amp; CONSULENTE IT</span><span class="mw-tag lang-en" lang="en">INTEGRATION ENGINEER &amp; IT CONSULTANT</span></p>
-      <h1 class="name"><span class="scramble">Marco</span> <span><span class="scramble">Weger</span><i class="cursor" aria-hidden="true"></i></span></h1>
+      <p class="kicker-k"><span class="lang-it">Integration Engineer &amp; Consulente IT</span><span class="lang-en" lang="en">Integration Engineer &amp; IT Consultant</span></p>
+      <p class="statement"><span class="lang-it"><span class="ln">Analizzo i processi.</span><span class="ln">Integro i sistemi.</span><span class="ln"><em>Ti do dati con cui decidere.</em></span></span><span class="lang-en" lang="en"><span class="ln">I analyse processes.</span><span class="ln">I integrate systems.</span><span class="ln"><em>I give you data to decide with.</em></span></span></p>
+    </div>
+  </section>
 
-      <div class="stdout hero-lines" data-seq>
-        <p class="type lang-it">Il gestionale non parla con le macchine.</p>
-        <p class="type lang-it">Le macchine non parlano con Excel.</p>
-        <p class="type lang-it">Excel non parla con nessuno.</p>
-        <p class="type punch lang-it"><mark>Io parlo con tutti e tre.</mark></p>
-        <p class="type lang-en" lang="en">Your ERP doesn't talk to your machines.</p>
-        <p class="type lang-en" lang="en">Your machines don't talk to Excel.</p>
-        <p class="type lang-en" lang="en">Excel doesn't talk to anyone.</p>
-        <p class="type punch lang-en" lang="en"><mark>I talk to all three.</mark></p>
-        <p class="hero-sub lang-it">Entro in azienda e <span class="rotator" data-words="analizzo i processi, dalla produzione all&#39;ufficio|collego gestionale, macchine e magazzino|automatizzo il lavoro che oggi si fa a mano|porto i dati delle macchine nei report di chi decide|sostituisco i file Excel con software su misura">analizzo i processi, dalla produzione all&#39;ufficio</span>.<br>Poi resto, perché qualcuno i log deve leggerli.</p>
-        <p class="hero-sub lang-en" lang="en">I walk into your company and <span class="rotator" data-words="map your processes, from the shop floor to the office|connect ERP, machines and warehouse|automate the work still done by hand|bring machine data into the reports people decide on|replace spreadsheets with software built for you">map your processes, from the shop floor to the office</span>.<br>Then I stick around, because someone has to read the logs.</p>
-      </div>
+  <section class="sec" id="cosa">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">il problema</span><span class="lang-en" lang="en">the problem</span></div>
+      <h2><span class="lang-it"><span class="ln">Tantissimi dati prodotti.</span><span class="ln"><em>E qualcuno che li ricopia a mano.</em></span></span><span class="lang-en" lang="en"><span class="ln">Lots of data produced.</span><span class="ln"><em>And someone retyping it by hand.</em></span></span></h2>
+      <p class="lead lang-it">Negli ultimi anni sono entrato in reparti, uffici tecnici, amministrazioni e magazzini. Il problema è quasi sempre lo stesso: i dati ci sono, i gestionali li aspettano, e in mezzo ci sono <span class="k">Excel, email e foglietti di carta</span>.</p>
+      <p class="lead lang-en" lang="en">In recent years I've walked into shop floors, engineering offices, admin departments and warehouses. The problem is nearly always the same: the data exists, the ERP is waiting for it, and in between there are <span class="k">spreadsheets, emails and scraps of paper</span>.</p>
+    </div>
+  </section>
 
-      <div class="term" data-seq>
-        <div class="term-line">
-          <span class="term-prompt">&gt;</span>
-          <a class="term-addr" href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>
-          <button class="term-copy" type="button" aria-live="polite" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button>
+  <section class="sec" id="lavori">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">lavori</span><span class="lang-en" lang="en">work</span></div>
+      <h2><span class="lang-it">3 esempi.</span><span class="lang-en" lang="en">3 examples.</span></h2>
+
+      <article class="case">
+        <div class="case-h"><b>01</b><span class="lang-it">caseificio · due stabilimenti</span><span class="lang-en" lang="en">dairy · two plants</span><span class="st"><span class="lang-it">● in uso da anni</span><span class="lang-en" lang="en">● in use for years</span></span></div>
+        <div class="case-b">
+          <div class="pre"><p class="tag"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></p><p class="lang-it">Carta, Excel e un gestionale di settore, non standard e molto personalizzato.</p><p class="lang-en" lang="en">Paper, Excel and an industry-specific ERP, non-standard and heavily customised.</p></div>
+          <div class="post"><p class="tag tag-on"><span class="lang-it">dopo</span><span class="lang-en" lang="en">after</span></p>
+            <ul class="lang-it">
+              <li>Tracciabilità partita dal <strong>prodotto finito</strong> e risalita fino all'acquisto del latte.</li>
+              <li><strong>Produzione e stagionatura</strong> tracciate per ogni prodotto: forme, porzioni, grattugiato.</li>
+              <li>Macchinari di produzione collegati, <strong>carrelli elevatori</strong> compresi.</li>
+              <li>Performance di <strong>macchine e persone</strong> misurate sui dati reali.</li>
+            </ul>
+            <ul class="lang-en" lang="en">
+              <li>Traceability starting from the <strong>finished product</strong> and traced back to the milk purchase.</li>
+              <li><strong>Production and ageing</strong> traced for every product: wheels, portions, grated.</li>
+              <li>Production machinery connected, <strong>forklifts</strong> included.</li>
+              <li>Performance of <strong>machines and people</strong> measured on real data.</li>
+            </ul>
+          </div>
         </div>
-      </div>
-      <nav class="links" aria-label="Profili">
-        <a href="https://github.com/marco-weger" target="_blank" rel="noopener">github ↗</a>
-        <a href="https://www.linkedin.com/in/marco-w-972471113/" target="_blank" rel="noopener">linkedin ↗</a>
-      </nav>
-    </div>
-  </section>
+        <div class="case-f"><h3><span class="lang-it">Dal latte al prodotto finito, tutto tracciato.</span><span class="lang-en" lang="en">From milk to finished product, all traced.</span></h3><p class="stat"><strong>1</strong><span><span class="lang-it">sistema per tutta la filiera</span><span class="lang-en" lang="en">system for the whole chain</span></span></p></div>
+      </article>
 
-  <section id="lavori" class="wip">
-    <div class="wrap">
-      <div class="block" data-seq>
-        <p class="cmd type">$ git status</p>
-        <pre class="out"><span class="lang-it">On branch main
-Modifiche in corso:
-  modificato:   lavori/</span><span class="lang-en" lang="en">On branch main
-Changes not staged for commit:
-  modified:   projects/</span></pre>
-        <h2 class="wip-title">Work in progress<span class="spin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></h2>
-        <p class="wip-text lang-it">Qui arriveranno i lavori. Per ora sono in compilazione, e finché c'è un warning non esce niente.</p>
-        <p class="wip-text lang-en" lang="en">Projects will land here. They're still compiling, and nothing ships while there's a warning.</p>
-        <p class="wip-text dim lang-it">Nel frattempo c'è <a href="https://github.com/marco-weger" target="_blank" rel="noopener">GitHub</a>. Oppure un caffè, offro io.</p>
-        <p class="wip-text dim lang-en" lang="en">Meanwhile there's <a href="https://github.com/marco-weger" target="_blank" rel="noopener">GitHub</a>. Or a coffee, my treat.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sezione futura: progetti personali. Nascosta finché non c'è contenuto (togliere hidden per attivarla). -->
-  <section id="built" class="built" hidden>
-    <div class="wrap">
-      <p class="cmd">$ ls side-projects/</p>
-    </div>
-  </section>
-
-  <section id="chi" class="about">
-    <div class="wrap about-inner">
-      <figure class="photo-wrap">
-        <button class="photo" id="photo" type="button" aria-pressed="false" aria-label="Marco Weger">
-          <img class="photo-a" src="images/marco.jpg" alt="Marco Weger" width="600" height="800" loading="lazy" decoding="async">
-          <img class="photo-b" src="images/marco-connesso.jpg" alt="" width="600" height="800" loading="lazy" aria-hidden="true">
-        </button>
-        <figcaption class="photo-cap" aria-live="polite"><span class="cap-off"><span class="lang-it">// scollegato</span><span class="lang-en" lang="en">// unplugged</span></span><span class="cap-on"><span class="lang-it">// collegato</span><span class="lang-en" lang="en">// connected</span></span></figcaption>
-      </figure>
-      <div class="about-text" data-seq>
-        <p class="cmd type">$ whoami</p>
-        <p class="who">marco weger · <span class="lang-it">laurea magistrale in Ingegneria Informatica, Politecnico di Milano</span><span class="lang-en" lang="en">MSc in Computer Engineering, Politecnico di Milano</span></p>
-        <p class="lang-it">Dal 2017 faccio dialogare linee di produzione, gestionali e magazzini. Ogni tanto anche le persone che li usano, che è la parte difficile.</p>
-        <p class="lang-en" lang="en">Since 2017 I've been getting production lines, ERPs and warehouses to talk to each other. Now and then the people using them too, which is the hard part.</p>
-        <p class="dim lang-it">Fuori dal lavoro organizzo un festival annuale da oltre 5000 ingressi e guido due associazioni. Al confronto, una migrazione di database è rilassante.</p>
-        <p class="dim lang-en" lang="en">Outside work I run an annual festival with over 5,000 admissions and lead two associations. A database migration is relaxing by comparison.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contatti" class="contact">
-    <div class="wrap" data-seq>
-      <p class="cmd cmd--band type">$ ping marco</p>
-      <p class="contact-q lang-it"><span class="scramble-v">Hai un Excel che fa paura anche a te?</span></p>
-      <p class="contact-q lang-en" lang="en"><span class="scramble-v">Got a spreadsheet that scares even you?</span></p>
-      <p class="contact-sub lang-it">Scrivimi. Le formule non le giudico, le sistemo.</p>
-      <p class="contact-sub lang-en" lang="en">Write to me. I don't judge the formulas, I fix them.</p>
-      <div class="term term--band">
-        <div class="term-line">
-          <span class="term-prompt">&gt;</span>
-          <a class="term-addr" href="mailto:hello@marcoweger.it">hello@marcoweger.it</a>
-          <button class="term-copy" type="button" aria-live="polite" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button>
+      <article class="case">
+        <div class="case-h"><b>02</b><span class="lang-it">rulli e mole industriali</span><span class="lang-en" lang="en">rollers and industrial grinding wheels</span><span class="st"><span class="lang-it">● in uso da anni</span><span class="lang-en" lang="en">● in use for years</span></span></div>
+        <div class="case-b">
+          <div class="pre"><p class="tag"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></p><p class="lang-it">Il prezzo del pezzo si stimava a mente, su valori di riferimento mai verificati.</p><p class="lang-en" lang="en">Part prices were estimated in someone's head, on reference values never checked.</p></div>
+          <div class="post"><p class="tag tag-on"><span class="lang-it">dopo</span><span class="lang-en" lang="en">after</span></p>
+            <ul class="lang-it">
+              <li>Con il supporto di uno studio di commercialisti abbiamo ribaltato <strong>i bilanci degli ultimi anni</strong> su ore macchina, ore uomo, energia e materiali.</li>
+              <li>Ne sono usciti i <strong>costi unitari</strong>: al minuto, al pezzo, al kWh.</li>
+              <li>Il <strong>preventivo</strong> del pezzo finito parte da quei costi unitari.</li>
+            </ul>
+            <ul class="lang-en" lang="en">
+              <li>With the support of an accounting firm we reallocated <strong>the last few years' balance sheets</strong> to machine hours, labour hours, energy and materials.</li>
+              <li>The result: the <strong>unit costs</strong>, per minute, per part, per kWh.</li>
+              <li>The <strong>quote</strong> for a finished part starts from those unit costs.</li>
+            </ul>
+          </div>
         </div>
+        <div class="case-f"><h3><span class="lang-it">Dal bilancio al preventivo del singolo pezzo.</span><span class="lang-en" lang="en">From the balance sheet to the quote for a single part.</span></h3><p class="stat"><strong>4</strong><span><span class="lang-it">decimali, valori reali validati con audit interni</span><span class="lang-en" lang="en">decimal places, real values validated by internal audits</span></span></p></div>
+      </article>
+
+      <article class="case">
+        <div class="case-h"><b>03</b><span class="lang-it">lavorazione materie plastiche · contoterzista</span><span class="lang-en" lang="en">plastics processing · contract manufacturer</span><span class="st"><span class="lang-it">● in produzione</span><span class="lang-en" lang="en">● in production</span></span></div>
+        <div class="case-b">
+          <div class="pre"><p class="tag"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></p><p class="lang-it">Riceve semilavorati dai clienti, li lavora e li rispedisce. I clienti vogliono sapere in ogni momento dove si trova il loro materiale.</p><p class="lang-en" lang="en">Receives semi-finished goods from clients, processes them and ships them back. Clients want to know where their material is at all times.</p></div>
+          <div class="post"><p class="tag tag-on"><span class="lang-it">dopo</span><span class="lang-en" lang="en">after</span></p>
+            <ul class="lang-it">
+              <li><strong>~15 macchine</strong> di produzione e magazzino interconnesse, di 3 costruttori diversi. 9 periziate per il credito d'imposta 4.0 / 5.0.</li>
+              <li>Tracciabilità del semilavorato in ingresso e in uscita, <strong>in tempo reale</strong> anche per il cliente. Validata dagli audit di più clienti.</li>
+              <li>Tracciati anche i <strong>consumabili</strong>, come mandrini e nastro adesivo.</li>
+              <li><strong>Magazzino ricambi</strong> interconnesso: chiedi una lama o un coltello circolare e viene scaricato in automatico.</li>
+            </ul>
+            <ul class="lang-en" lang="en">
+              <li><strong>~15 production and warehouse machines</strong> interconnected, from 3 different makers. 9 certified for the Industry 4.0 / 5.0 tax credit.</li>
+              <li>Traceability of semi-finished goods in and out, <strong>in real time</strong> for the client too. Validated by audits from several clients.</li>
+              <li><strong>Consumables</strong> traced too, such as mandrels and adhesive tape.</li>
+              <li>Interconnected <strong>spare-parts store</strong>: ask for a blade or a circular knife and it is booked out of stock automatically.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="case-f"><h3><span class="lang-it">Contoterzista interconnesso, dall'arrivo alla spedizione.</span><span class="lang-en" lang="en">Contract manufacturer, interconnected from arrival to shipping.</span></h3><p class="stat"><strong>~3-4 → ~0</strong><span><span class="lang-it">giorni di fermo al mese, nell'ultimo anno</span><span class="lang-en" lang="en">days of downtime a month, over the last year</span></span></p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="metodo">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">metodo</span><span class="lang-en" lang="en">method</span></div>
+      <h2><span class="lang-it">Come lavoro.</span><span class="lang-en" lang="en">How I work.</span></h2>
+      <div class="tline" id="pipe">
+        <div class="ph"><p class="ph-l"><span class="lang-it">prima</span><span class="lang-en" lang="en">before</span></p><div class="ph-row">
+          <div class="st-i"><h3>Audit</h3><p class="lang-it">Una giornata in azienda per trovare il <span class="k">collo di bottiglia</span> più costoso, in soldi o in tempo.</p><p class="lang-en" lang="en">One day on site to find the most expensive <span class="k">bottleneck</span>, in money or time.</p></div>
+          <div class="st-i"><h3><span class="lang-it">Proposta</span><span class="lang-en" lang="en">Proposal</span></h3><p class="lang-it"><span class="k">Entro una settimana</span>: analisi, costi, risultato atteso.</p><p class="lang-en" lang="en"><span class="k">Within a week</span>: analysis, costs, expected result.</p></div>
+        </div></div>
+        <div class="ph"><p class="ph-l"><span class="lang-it">durante</span><span class="lang-en" lang="en">during</span></p><div class="ph-row">
+          <div class="st-i"><h3><span class="lang-it">Realizzazione</span><span class="lang-en" lang="en">Delivery</span></h3><p class="lang-it">Sviluppo, collaudo con te protagonista, rilascio. <span class="k">Dati e sicurezza</span> al primo posto.</p><p class="lang-en" lang="en">Development, testing with you at the centre, release. <span class="k">Data and security</span> first.</p></div>
+        </div></div>
+        <div class="ph"><p class="ph-l"><span class="lang-it">dopo</span><span class="lang-en" lang="en">after</span></p><div class="ph-row">
+          <div class="st-i"><h3><span class="lang-it">Validazione e assistenza</span><span class="lang-en" lang="en">Validation and support</span></h3><p class="lang-it">Analizziamo i dati insieme e verifichiamo i risultati rispetto agli <span class="k">obiettivi della proposta</span>.</p><p class="lang-en" lang="en">We analyse the data together and check the results against the <span class="k">goals set in the proposal</span>.</p></div>
+        </div></div>
       </div>
     </div>
   </section>
 
+  <section class="sec" id="perche">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">perché io</span><span class="lang-en" lang="en">why me</span></div>
+      <div class="ops">
+        <div><b><span class="lang-it">~10 anni</span><span class="lang-en" lang="en">~10 years</span></b><span><span class="lang-it">di esperienza in integrazioni industriali, <span class="k">a 28 anni</span>.</span><span class="lang-en" lang="en">of experience in industrial integration, <span class="k">at 28</span>.</span></span></div>
+        <div><b><span class="lang-it">~100+ macchine</span><span class="lang-en" lang="en">~100+ machines</span></b><span><span class="lang-it">collegate, <span class="k">~80 % via OPC UA</span>.</span><span class="lang-en" lang="en">connected, <span class="k">~80 % via OPC UA</span>.</span></span></div>
+        <div><b><span class="lang-it">~20-30 aziende</span><span class="lang-en" lang="en">~20-30 companies</span></b><span><span class="lang-it"><span class="k">8 settori</span>: alimentare e caseario, plastica, cosmetica, gomma, meccanica, logistica, edilizia, artigianato.</span><span class="lang-en" lang="en"><span class="k">8 sectors</span>: food and dairy, plastics, cosmetics, rubber, mechanical engineering, logistics, construction, crafts.</span></span></div>
+        <div><b><span class="lang-it">il tuo IT interno</span><span class="lang-en" lang="en">your in-house IT</span></b><span><span class="lang-it"><span class="k">Un solo referente</span> per tutti i sistemi: quelli che hai e quelli che arriveranno.</span><span class="lang-en" lang="en"><span class="k">One point of contact</span> for every system: the ones you have and the ones still to come.</span></span></div>
+      </div>
+      <div class="stack"><p class="stack-l">stack</p><ul class="logos"><li class="lg-siemens" data-name="Siemens" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Siemens"><path d="M1.478 10.016c.24 0 .59.046 1.046.14v.726a2.465 2.465 0 0 0-.946-.213c-.41 0-.615.118-.615.354 0 .088.041.16.124.216.069.045.258.14.568.286.446.208.743.388.89.541.176.182.264.417.264.705 0 .415-.172.73-.516.949-.279.176-.64.264-1.085.264-.375 0-.753-.046-1.133-.139v-.755c.41.135.774.203 1.09.203.437 0 .655-.121.655-.362a.302.302 0 0 0-.095-.227c-.065-.065-.232-.155-.5-.27-.481-.208-.795-.384-.94-.53a.999.999 0 0 1-.284-.73c0-.377.137-.666.413-.864.272-.196.626-.294 1.064-.294zm21.19 0c.246 0 .565.04.956.123l.09.016v.727a2.471 2.471 0 0 0-.948-.213c-.409 0-.612.118-.612.354 0 .088.04.16.123.216.066.043.256.139.57.286.443.208.74.388.889.541.176.182.264.417.264.705 0 .415-.172.73-.514.949-.28.176-.643.264-1.087.264-.376 0-.754-.046-1.134-.139v-.755c.407.135.77.203 1.09.203.437 0 .655-.121.655-.362 0-.09-.03-.166-.092-.227-.066-.065-.233-.155-.503-.27-.48-.206-.793-.382-.94-.53a.997.997 0 0 1-.284-.732c0-.376.137-.664.413-.862.272-.196.627-.294 1.064-.294zm-12.674.066l.92 2.444.942-2.444h1.257v3.825h-.968v-2.708l-1.072 2.747h-.632l-1.052-2.747v2.708H8.67v-3.825zm-5.587 0v3.825H3.386v-3.825zm3.554 0v.692H6.327v.864H7.75v.63H6.327v.908h1.677v.73h-2.66v-3.824zm8.707 0v.692h-1.634v.864h1.422v.63h-1.422v.908h1.677v.73H14.05v-3.824zm1.898 0l1.255 2.56v-2.56h.719v3.825h-1.15l-1.288-2.595v2.595h-.72v-3.825z"/></svg><span class="lname">Siemens</span></li><li class="lg-opcua" data-name="OPC UA" tabindex="0"><span class="glyph" role="img" aria-label="OPC UA">OPC UA</span><span class="lname"><span class="lang-it">protocollo</span><span class="lang-en" lang="en">protocol</span></span></li><li class="lg-modbus" data-name="Modbus" tabindex="0"><span class="glyph" role="img" aria-label="Modbus">MODBUS</span><span class="lname"><span class="lang-it">protocollo</span><span class="lang-en" lang="en">protocol</span></span></li><li class="lg-python" data-name="Python" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Python"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg><span class="lname">Python</span></li><li class="lg-fastapi" data-name="FastAPI" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="FastAPI"><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></svg><span class="lname">FastAPI</span></li><li class="lg-microsoftsqlserver" data-name="Microsoft SQL Server" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Microsoft SQL Server"><path d="M4.724 2.505s-.08.127-.004.315c.046.116.186.256.34.404 0 0 1.615 1.576 1.813 1.804.895 1.033 1.284 2.05 1.32 3.453.022.9-.151 1.692-.573 2.613-.756 1.649-2.35 3.468-4.81 5.49l.36-.12c.233-.173.548-.359 1.292-.766 1.713-.936 3.636-1.798 5.999-2.686 3.399-1.277 8.99-2.776 12.172-3.263l.331-.051-.05-.08c-.292-.452-.49-.731-.73-1.027-.697-.863-1.542-1.567-2.577-2.146-1.422-.797-3.267-1.416-5.6-1.88a67.93 67.93 0 00-2.191-.375 209.29 209.29 0 01-3.924-.64c-.425-.075-1.06-.181-1.481-.272a9.404 9.404 0 01-.961-.258c-.268-.105-.645-.207-.726-.515zm.936.909c.003-.002.063.017.137.042.136.046.316.1.526.159.146.04.307.084.479.127.218.056.399.104.401.107.024.027.391 1.198.516 1.647.048.172.084.315.081.318a.789.789 0 01-.09-.14c-.424-.746-1.097-1.505-1.874-2.116a3.104 3.104 0 01-.176-.144zm1.79.494c.018-.001.099.012.195.034.619.136 1.725.35 2.435.47.119.02.216.04.216.047a.348.348 0 01-.098.062c-.119.06-.602.349-.763.457-.403.27-.766.559-1.03.821a5.4 5.4 0 01-.197.192c-.003 0-.022-.062-.041-.137a12.09 12.09 0 00-.65-1.779 1.801 1.801 0 01-.071-.165c0-.001 0-.002.004-.002zm3.147.598c.02.007.06.13.129.404a6.05 6.05 0 01.153 1.977l-.012.038-.187-.06c-.388-.124-1.02-.31-1.562-.46a6.625 6.625 0 01-.56-.17c0-.022.449-.471.642-.642.369-.326 1.362-1.098 1.397-1.087zm.25.036c.011-.01 1.504.248 2.182.378.506.097 1.237.25 1.281.269.022.008-.054.05-.297.16-.96.432-1.672.82-2.38 1.293-.186.124-.341.226-.344.226-.004 0-.006-.104-.006-.23 0-.69-.139-1.387-.391-1.976a.688.688 0 01-.045-.12zm3.86.764c.011.011-.038.306-.08.48-.132.54-.482 1.344-.914 2.099a2.26 2.26 0 01-.152.246 1.499 1.499 0 01-.219-.115c-.422-.247-.9-.48-1.425-.697a4.588 4.588 0 01-.278-.12c-.024-.022 1.143-.795 1.762-1.166.495-.297 1.292-.741 1.306-.727zm.276.043c.033 0 .695.18 1.037.283.853.255 1.837.614 2.475.904l.265.12-.187.043c-1.561.36-2.9.773-4.188 1.296-.107.044-.2.08-.207.08a.911.911 0 01.075-.185c.388-.823.638-1.687.703-2.42.006-.067.018-.121.027-.121zm-6.58 1.512c.01-.01.514.108.789.185.413.116 1.292.41 1.292.433 0 .004-.097.089-.215.188-.475.397-.934.813-1.483 1.343a5.27 5.27 0 01-.308.285c-.007 0-.01-.023-.006-.05.083-.611.065-1.395-.05-2.193a1.29 1.29 0 01-.02-.19zm10.61.01c.007.008-.234.385-.384.6-.22.314-.537.726-1.261 1.637l-.954 1.202a9.418 9.418 0 01-.269.333c-.003 0-.05-.066-.103-.146a7.584 7.584 0 00-1.47-1.625 9.59 9.59 0 00-.27-.218.427.427 0 01-.074-.063c0-.01.617-.274 1.088-.466a37.02 37.02 0 012.778-.99c.442-.135.912-.27.919-.264zm.278.073a.93.93 0 01.207.1 12.274 12.274 0 012.428 1.824c.194.19.667.683.66.687l-.363.029c-1.53.115-3.486.44-5.37.893-.128.03-.238.056-.246.056-.007 0 .133-.14.311-.312 1.107-1.063 1.611-1.734 2.205-2.934.088-.178.163-.333.166-.342h.002zm-8.088.83c.051.01.523.23.879.408.325.163.818.426.843.449.003.003-.17.093-.386.201-.683.342-1.268.664-1.878 1.037-.175.107-.32.194-.325.194-.015 0-.01-.013.088-.191a7.702 7.702 0 00.738-2.002c.014-.062.03-.1.041-.097zm-.475.084c.01.01-.112.46-.19.7a9.092 9.092 0 01-.835 1.808l-.09.147-.203-.197a2.671 2.671 0 00-.676-.5 1.009 1.009 0 01-.176-.102c0-.03.62-.593 1.098-.998.343-.29 1.064-.867 1.072-.858zm2.888 1.188l.177.115c.407.264.888.619 1.255.924.206.172.605.53.687.616l.044.047-.294.082a53.8 53.8 0 00-4.45 1.424c-.167.061-.31.112-.32.112-.021 0-.042.019.333-.326.96-.883 1.807-1.856 2.44-2.802zm-.759.19c.009.009-.492.71-.789 1.106-.356.473-.99 1.265-1.426 1.78a8.769 8.769 0 01-.346.397c-.01.003-.015-.05-.016-.133 0-.44-.112-.91-.308-1.308-.083-.168-.097-.208-.08-.224.068-.062 1.127-.666 1.794-1.023.459-.246 1.163-.604 1.171-.595zm-4.59 1.125a3.988 3.988 0 01.812.518c.008.005-.087.083-.21.172-.345.249-.87.644-1.173.886-.32.255-.331.263-.295.207.24-.367.36-.574.486-.84.113-.236.224-.516.304-.76a.675.675 0 01.077-.183zm1.223.96c.017-.003.04.028.139.175.207.31.366.722.407 1.058l.008.073-.497.192c-.89.346-1.711.687-2.266.94-.155.072-.428.202-.607.292-.179.09-.325.16-.325.156 0-.004.112-.089.25-.188 1.087-.79 2.025-1.654 2.732-2.519.075-.092.144-.172.153-.178a.016.016 0 01.006-.002zm-.564.14c.015.014-.401.484-.681.77-.7.715-1.396 1.275-2.256 1.821-.108.069-.206.13-.22.138-.023.014.008-.022.386-.434.238-.259.42-.474.628-.743.136-.177.162-.202.362-.346.537-.388 1.767-1.221 1.781-1.207zM9.925 0c-.08-.01-1.371.455-2.2.791-1.123.457-1.996.894-2.534 1.272-.2.14-.452.393-.488.49a.356.356 0 00-.021.123l.488.46 1.158.37L9.087 4l3.153.542.032-.27-.028-.005-.415-.066-.085-.148a27.702 27.702 0 01-1.177-2.325 12.264 12.264 0 01-.53-1.465C9.969.02 9.962.005 9.925 0zm-.061.186h.005c.003.003.017.105.032.225.062.508.176 1 .354 1.53.134.4.136.377-.024.332-.37-.103-2.032-.388-3.234-.555a8.796 8.796 0 01-.357-.053c-.015-.015.867-.477 1.258-.66.501-.232 1.867-.8 1.966-.819zM6.362 1.814l.141.048c.772.262 2.706.632 3.775.72.12.01.222.021.225.024.003.003-.1.058-.228.122-.515.258-1.083.573-1.476.819-.115.072-.22.13-.235.129a4.868 4.868 0 01-.17-.027l-.144-.023-.365-.355c-.641-.62-1.141-1.1-1.335-1.28zm-.143.114l.511.638c.282.35.564.699.626.774.063.075.111.138.108.14-.014.011-.74-.13-1.125-.219a8.532 8.532 0 01-.803-.212l-.2-.064.001-.049c.003-.245.312-.607.836-.976zm4.352.869c.015.001.032.032.077.131.124.272.51 1.008.603 1.15.03.047.08.05-.433-.033-1.23-.198-1.629-.265-1.629-.273a.36.36 0 01.083-.054 7.13 7.13 0 001.107-.767l.175-.147c.006-.005.012-.008.017-.007zm4.309 8.408l-4.808 1.568-4.18 1.846-1.17.31c-.298.282-.613.568-.948.86-.37.321-.716.612-.98.822a7.46 7.46 0 00-.953.945c-.332.414-.592.854-.704 1.193-.2.61-.103 1.228.285 1.798.495.728 1.48 1.468 2.625 1.972.585.256 1.57.588 2.31.774 1.233.312 3.614.65 4.926.7.266.01.62.01.637-.002.028-.019.233-.405.47-.89.806-1.646 1.389-3.19 1.703-4.508.19-.799.338-1.863.434-3.125.027-.354.037-1.533.016-1.934a13.564 13.564 0 00-.183-1.706.435.435 0 01-.012-.15c.014-.01.059-.025.65-.197zm-1.1.645c.045 0 .16 1.114.191 1.82.006.151.005.247-.004.247-.028 0-.615-.345-1.032-.606a28.716 28.716 0 01-1.162-.772c-.035-.028-.031-.029.266-.131.505-.174 1.704-.558 1.742-.558zm-2.448.803c.03 0 .115.047.315.172.75.47 1.766 1.035 2.2 1.225.136.06.151.036-.16.247-.662.45-1.486.892-2.497 1.342a7.59 7.59 0 01-.331.142.989.989 0 01.043-.2c.245-.905.383-1.82.387-2.554.002-.362.002-.364.037-.373h.006zm-.504.193c.021.022.006.834-.02 1.056a9.206 9.206 0 01-.418 1.837c-.014.017-.511-.468-.676-.66a4.918 4.918 0 01-.669-.973c-.082-.162-.214-.484-.202-.493.056-.04 1.971-.78 1.985-.767zm-2.375.936c.004 0 .008.001.01.004a.881.881 0 01.056.131c.116.315.376.782.602 1.08a6.247 6.247 0 001.017 1.06c.023.02.03.016-.562.24a48.53 48.53 0 01-2.294.8c-.327.106-.604.195-.615.2-.033.011-.023-.009.073-.158.427-.666 1.073-1.97 1.435-2.892.062-.16.122-.32.133-.356.015-.052.031-.07.08-.092a.149.149 0 01.065-.017zm-.728.3c.01.009-.174.398-.356.751-.351.686-.739 1.361-1.253 2.185l-.182.288c-.018.027-.026.018-.082-.094a3.307 3.307 0 01-.28-.842 3.39 3.39 0 01.02-1.083c.047-.227.045-.222.152-.276.462-.237 1.966-.942 1.981-.929zm6.268.255v.154a20.106 20.106 0 01-.255 2.992 9.362 9.362 0 01-1.898-.782c-.354-.194-.865-.507-.85-.522.003-.004.154-.083.334-.177.714-.37 1.395-.77 1.988-1.166.222-.148.555-.389.629-.454zM4.981 15.41c.015 0 .011.028-.012.161a4.137 4.137 0 00-.041.39c-.03.532.057.924.32 1.46.074.15.132.274.129.276-.027.023-2.43.726-3.186.933l-.435.12c-.027.008-.029.002-.02-.06.083-.533.49-1.232 1.058-1.82.378-.39.68-.622 1.195-.915a30.782 30.782 0 01.992-.545zm5.669 1.015c.002-.002.091.045.197.107.777.449 1.86.87 2.783 1.081l.084.02-.115.063c-.482.268-2.071.929-3.694 1.537a68.82 68.82 0 00-.513.194.314.314 0 01-.082.027c0-.004.067-.132.149-.286.456-.852.91-1.887 1.144-2.605.023-.073.044-.135.047-.138zm-.578.19a1.39 1.39 0 01-.063.169 23.534 23.534 0 01-1.261 2.54 9.009 9.009 0 01-.252.433c-.005 0-.114-.066-.244-.145-.77-.472-1.452-1.052-1.9-1.617l-.064-.08.332-.091a23.616 23.616 0 003.19-1.103c.142-.06.26-.109.262-.106zm3.59 1.253c.001 0 .002.001.002.003 0 .08-.183.828-.336 1.37-.128.453-.236.808-.435 1.437a8.533 8.533 0 01-.168.504 15.004 15.004 0 01-3-.841 7.964 7.964 0 01-.639-.283c-.006-.007.213-.11.486-.23 1.655-.721 3.369-1.543 3.955-1.896a.432.432 0 01.135-.064zm-8.287.283c.009.009-.454.671-1.1 1.576l-.587.823c-.097.139-.245.358-.329.488l-.153.236-.162-.137c-.191-.16-.525-.501-.677-.69-.312-.389-.523-.798-.607-1.174-.038-.174-.04-.262-.003-.273a176.26 176.26 0 011.934-.455l1.3-.305c.209-.05.382-.09.384-.089zm.465.178l.117.131a6.763 6.763 0 001.706 1.394c.115.066.202.124.195.128a281.967 281.967 0 01-4.33 1.53.858.858 0 01-.072-.048l-.067-.048.105-.152c.34-.493.768-1.035 1.705-2.162zm2.9 2.073c.003-.003.165.054.362.128.473.177.844.292 1.347.418.617.155 1.51.31 2.038.354.08.006.122.016.11.024-.025.016-.56.194-.953.318a258.526 258.526 0 01-4.636 1.363c-.035.007-.157-.025-.157-.04 0-.009.087-.119.193-.246a22.027 22.027 0 001.476-1.984 56.9 56.9 0 01.22-.335zm-.642.018c.005.005-.253.418-.706 1.132-.192.301-.409.645-.483.762-.075.118-.184.298-.242.4l-.107.185-.054-.014c-.13-.035-1.049-.36-1.291-.456-.301-.12-.615-.264-.846-.389-.289-.156-.655-.388-.627-.397l1.105-.302c1.592-.434 2.473-.683 3.05-.864.109-.033.199-.059.2-.057zm4.523 1.061h.006c.015.038-.575 1.67-.79 2.188-.049.116-.066.145-.092.143a55.54 55.54 0 01-1.433-.2c-.906-.138-2.423-.403-2.806-.49l-.089-.02.543-.122c1.164-.262 1.723-.403 2.29-.577a16.544 16.544 0 002.138-.824c.113-.052.21-.093.233-.098Z"/></svg><span class="lname">SQL Server</span></li><li class="lg-mysql" data-name="MySQL" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="MySQL"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></svg><span class="lname">MySQL</span></li><li class="lg-mongodb" data-name="MongoDB" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="MongoDB"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></svg><span class="lname">MongoDB</span></li><li class="lg-redis" data-name="Redis" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Redis"><path d="M22.71 13.145c-1.66 2.092-3.452 4.483-7.038 4.483-3.203 0-4.397-2.825-4.48-5.12.701 1.484 2.073 2.685 4.214 2.63 4.117-.133 6.94-3.852 6.94-7.239 0-4.05-3.022-6.972-8.268-6.972-3.752 0-8.4 1.428-11.455 3.685C2.59 6.937 3.885 9.958 4.35 9.626c2.648-1.904 4.748-3.13 6.784-3.744C8.12 9.244.886 17.05 0 18.425c.1 1.261 1.66 4.648 2.424 4.648.232 0 .431-.133.664-.365a100.49 100.49 0 0 0 5.54-6.765c.222 3.104 1.748 6.898 6.014 6.898 3.819 0 7.604-2.756 9.33-8.965.2-.764-.73-1.361-1.261-.73zm-4.349-5.013c0 1.959-1.926 2.922-3.685 2.922-.941 0-1.664-.247-2.235-.568 1.051-1.592 2.092-3.225 3.21-4.973 1.972.334 2.71 1.43 2.71 2.619z"/></svg><span class="lname">Redis</span></li><li class="lg-clickhouse" data-name="ClickHouse" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="ClickHouse"><path d="M21.333 10H24v4h-2.667ZM16 1.335h2.667v21.33H16Zm-5.333 0h2.666v21.33h-2.666ZM0 22.665V1.335h2.667v21.33zm5.333-21.33H8v21.33H5.333Z"/></svg><span class="lname">ClickHouse</span></li><li class="lg-elasticsearch" data-name="Elasticsearch" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Elasticsearch"><path d="M13.394 0C8.683 0 4.609 2.716 2.644 6.667h15.641a4.77 4.77 0 0 0 3.073-1.11c.446-.375.864-.785 1.247-1.243l.001-.002A11.974 11.974 0 0 0 13.394 0zM1.804 8.889a12.009 12.009 0 0 0 0 6.222h14.7a3.111 3.111 0 1 0 0-6.222zm.84 8.444C4.61 21.283 8.684 24 13.395 24c3.701 0 7.011-1.677 9.212-4.312l-.001-.002a9.958 9.958 0 0 0-1.247-1.243 4.77 4.77 0 0 0-3.073-1.11z"/></svg><span class="lname">Elasticsearch</span></li><li class="lg-docker" data-name="Docker" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Docker"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></svg><span class="lname">Docker</span></li><li class="lg-kubernetes" data-name="Kubernetes" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Kubernetes"><path d="M10.204 14.35l.007.01-.999 2.413a5.171 5.171 0 0 1-2.075-2.597l2.578-.437.004.005a.44.44 0 0 1 .484.606zm-.833-2.129a.44.44 0 0 0 .173-.756l.002-.011L7.585 9.7a5.143 5.143 0 0 0-.73 3.255l2.514-.725.002-.009zm1.145-1.98a.44.44 0 0 0 .699-.337l.01-.005.15-2.62a5.144 5.144 0 0 0-3.01 1.442l2.147 1.523.004-.002zm.76 2.75l.723.349.722-.347.18-.78-.5-.623h-.804l-.5.623.179.779zm1.5-3.095a.44.44 0 0 0 .7.336l.008.003 2.134-1.513a5.188 5.188 0 0 0-2.992-1.442l.148 2.615.002.001zm10.876 5.97l-5.773 7.181a1.6 1.6 0 0 1-1.248.594l-9.261.003a1.6 1.6 0 0 1-1.247-.596l-5.776-7.18a1.583 1.583 0 0 1-.307-1.34L2.1 5.573c.108-.47.425-.864.863-1.073L11.305.513a1.606 1.606 0 0 1 1.385 0l8.345 3.985c.438.209.755.604.863 1.073l2.062 8.955c.108.47-.005.963-.308 1.34zm-3.289-2.057c-.042-.01-.103-.026-.145-.034-.174-.033-.315-.025-.479-.038-.35-.037-.638-.067-.895-.148-.105-.04-.18-.165-.216-.216l-.201-.059a6.45 6.45 0 0 0-.105-2.332 6.465 6.465 0 0 0-.936-2.163c.052-.047.15-.133.177-.159.008-.09.001-.183.094-.282.197-.185.444-.338.743-.522.142-.084.273-.137.415-.242.032-.024.076-.062.11-.089.24-.191.295-.52.123-.736-.172-.216-.506-.236-.745-.045-.034.027-.08.062-.111.088-.134.116-.217.23-.33.35-.246.25-.45.458-.673.609-.097.056-.239.037-.303.033l-.19.135a6.545 6.545 0 0 0-4.146-2.003l-.012-.223c-.065-.062-.143-.115-.163-.25-.022-.268.015-.557.057-.905.023-.163.061-.298.068-.475.001-.04-.001-.099-.001-.142 0-.306-.224-.555-.5-.555-.275 0-.499.249-.499.555l.001.014c0 .041-.002.092 0 .128.006.177.044.312.067.475.042.348.078.637.056.906a.545.545 0 0 1-.162.258l-.012.211a6.424 6.424 0 0 0-4.166 2.003 8.373 8.373 0 0 1-.18-.128c-.09.012-.18.04-.297-.029-.223-.15-.427-.358-.673-.608-.113-.12-.195-.234-.329-.349-.03-.026-.077-.062-.111-.088a.594.594 0 0 0-.348-.132.481.481 0 0 0-.398.176c-.172.216-.117.546.123.737l.007.005.104.083c.142.105.272.159.414.242.299.185.546.338.743.522.076.082.09.226.1.288l.16.143a6.462 6.462 0 0 0-1.02 4.506l-.208.06c-.055.072-.133.184-.215.217-.257.081-.546.11-.895.147-.164.014-.305.006-.48.039-.037.007-.09.02-.133.03l-.004.002-.007.002c-.295.071-.484.342-.423.608.061.267.349.429.645.365l.007-.001.01-.003.129-.029c.17-.046.294-.113.448-.172.33-.118.604-.217.87-.256.112-.009.23.069.288.101l.217-.037a6.5 6.5 0 0 0 2.88 3.596l-.09.218c.033.084.069.199.044.282-.097.252-.263.517-.452.813-.091.136-.185.242-.268.399-.02.037-.045.095-.064.134-.128.275-.034.591.213.71.248.12.556-.007.69-.282v-.002c.02-.039.046-.09.062-.127.07-.162.094-.301.144-.458.132-.332.205-.68.387-.897.05-.06.13-.082.215-.105l.113-.205a6.453 6.453 0 0 0 4.609.012l.106.192c.086.028.18.042.256.155.136.232.229.507.342.84.05.156.074.295.145.457.016.037.043.09.062.129.133.276.442.402.69.282.247-.118.341-.435.213-.71-.02-.039-.045-.096-.065-.134-.083-.156-.177-.261-.268-.398-.19-.296-.346-.541-.443-.793-.04-.13.007-.21.038-.294-.018-.022-.059-.144-.083-.202a6.499 6.499 0 0 0 2.88-3.622c.064.01.176.03.213.038.075-.05.144-.114.28-.104.266.039.54.138.87.256.154.06.277.128.448.173.036.01.088.019.13.028l.009.003.007.001c.297.064.584-.098.645-.365.06-.266-.128-.537-.423-.608zM16.4 9.701l-1.95 1.746v.005a.44.44 0 0 0 .173.757l.003.01 2.526.728a5.199 5.199 0 0 0-.108-1.674A5.208 5.208 0 0 0 16.4 9.7zm-4.013 5.325a.437.437 0 0 0-.404-.232.44.44 0 0 0-.372.233h-.002l-1.268 2.292a5.164 5.164 0 0 0 3.326.003l-1.27-2.296h-.01zm1.888-1.293a.44.44 0 0 0-.27.036.44.44 0 0 0-.214.572l-.003.004 1.01 2.438a5.15 5.15 0 0 0 2.081-2.615l-2.6-.44-.004.005z"/></svg><span class="lname">Kubernetes</span></li><li class="lg-nginx" data-name="NGINX" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="NGINX"><path d="M12 0L1.605 6v12L12 24l10.395-6V6L12 0zm6 16.59c0 .705-.646 1.29-1.529 1.29-.631 0-1.351-.255-1.801-.81l-6-7.141v6.66c0 .721-.57 1.29-1.274 1.29H7.32c-.721 0-1.29-.6-1.29-1.29V7.41c0-.705.63-1.29 1.5-1.29.646 0 1.38.255 1.83.81l5.97 7.141V7.41c0-.721.6-1.29 1.29-1.29h.075c.72 0 1.29.6 1.29 1.29v9.18H18z"/></svg><span class="lname">NGINX</span></li><li class="lg-githubactions" data-name="GitHub Actions" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="GitHub Actions"><path d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.504.504 0 0 1-.354.146zm9.353-.147l1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001zM4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85zm2.03-2.436L4 6.602V3.406l2.557 1.61zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3h-2.08a3.503 3.503 0 0 1-3.46 3 3.502 3.502 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.502 3.502 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.008 5.008 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.482 2.482 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.502 3.502 0 0 1 3.46 3h2.08a3.503 3.503 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5zm-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5zM5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4zm9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm12 0c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3.002c-.007.001-.013.005-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.503 3.503 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5zm-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5z"/></svg><span class="lname">GitHub Actions</span></li><li class="lg-grafana" data-name="Grafana" tabindex="0"><svg viewBox="0 0 24 24" role="img" aria-label="Grafana"><path d="M23.02 10.59a8.578 8.578 0 0 0-.862-3.034 8.911 8.911 0 0 0-1.789-2.445c.337-1.342-.413-2.505-.413-2.505-1.292-.08-2.113.4-2.416.62-.052-.02-.102-.044-.154-.064-.22-.089-.446-.172-.677-.247-.231-.073-.47-.14-.711-.197a9.867 9.867 0 0 0-.875-.161C14.557.753 12.94 0 12.94 0c-1.804 1.145-2.147 2.744-2.147 2.744l-.018.093c-.098.029-.2.057-.298.088-.138.042-.275.094-.413.143-.138.055-.275.107-.41.166a8.869 8.869 0 0 0-1.557.87l-.063-.029c-2.497-.955-4.716.195-4.716.195-.203 2.658.996 4.33 1.235 4.636a11.608 11.608 0 0 0-.607 2.635C1.636 12.677.953 15.014.953 15.014c1.926 2.214 4.171 2.351 4.171 2.351.003-.002.006-.002.006-.005.285.509.615.994.986 1.446.156.19.32.371.488.548-.704 2.009.099 3.68.099 3.68 2.144.08 3.553-.937 3.849-1.173a9.784 9.784 0 0 0 3.164.501h.08l.055-.003.107-.002.103-.005.003.002c1.01 1.44 2.788 1.646 2.788 1.646 1.264-1.332 1.337-2.653 1.337-2.94v-.058c0-.02-.003-.039-.003-.06.265-.187.52-.387.758-.6a7.875 7.875 0 0 0 1.415-1.7c1.43.083 2.437-.885 2.437-.885-.236-1.49-1.085-2.216-1.264-2.354l-.018-.013-.016-.013a.217.217 0 0 1-.031-.02c.008-.092.016-.18.02-.27.011-.162.016-.323.016-.48v-.253l-.005-.098-.008-.135a1.891 1.891 0 0 0-.01-.13c-.003-.042-.008-.083-.013-.125l-.016-.124-.018-.122a6.215 6.215 0 0 0-2.032-3.73 6.015 6.015 0 0 0-3.222-1.46 6.292 6.292 0 0 0-.85-.048l-.107.002h-.063l-.044.003-.104.008a4.777 4.777 0 0 0-3.335 1.695c-.332.4-.592.84-.768 1.297a4.594 4.594 0 0 0-.312 1.817l.003.091c.005.055.007.11.013.164a3.615 3.615 0 0 0 .698 1.82 3.53 3.53 0 0 0 1.827 1.282c.33.098.66.14.971.137.039 0 .078 0 .114-.002l.063-.003c.02 0 .041-.003.062-.003.034-.002.065-.007.099-.01.007 0 .018-.003.028-.003l.031-.005.06-.008a1.18 1.18 0 0 0 .112-.02c.036-.008.072-.013.109-.024a2.634 2.634 0 0 0 .914-.415c.028-.02.056-.041.085-.065a.248.248 0 0 0 .039-.35.244.244 0 0 0-.309-.06l-.078.042c-.09.044-.184.083-.283.116a2.476 2.476 0 0 1-.475.096c-.028.003-.054.006-.083.006l-.083.002c-.026 0-.054 0-.08-.002l-.102-.006h-.012l-.024.006c-.016-.003-.031-.003-.044-.006-.031-.002-.06-.007-.091-.01a2.59 2.59 0 0 1-.724-.213 2.557 2.557 0 0 1-.667-.438 2.52 2.52 0 0 1-.805-1.475 2.306 2.306 0 0 1-.029-.444l.006-.122v-.023l.002-.031c.003-.021.003-.04.005-.06a3.163 3.163 0 0 1 1.352-2.29 3.12 3.12 0 0 1 .937-.43 2.946 2.946 0 0 1 .776-.101h.06l.07.002.045.003h.026l.07.005a4.041 4.041 0 0 1 1.635.49 3.94 3.94 0 0 1 1.602 1.662 3.77 3.77 0 0 1 .397 1.414l.005.076.003.075c.002.026.002.05.002.075 0 .024.003.052 0 .07v.065l-.002.073-.008.174a6.195 6.195 0 0 1-.08.639 5.1 5.1 0 0 1-.267.927 5.31 5.31 0 0 1-.624 1.13 5.052 5.052 0 0 1-3.237 2.014 4.82 4.82 0 0 1-.649.066l-.039.003h-.287a6.607 6.607 0 0 1-1.716-.265 6.776 6.776 0 0 1-3.4-2.274 6.75 6.75 0 0 1-.746-1.15 6.616 6.616 0 0 1-.714-2.596l-.005-.083-.002-.02v-.056l-.003-.073v-.096l-.003-.104v-.07l.003-.163c.008-.22.026-.45.054-.678a8.707 8.707 0 0 1 .28-1.355c.128-.444.286-.872.473-1.277a7.04 7.04 0 0 1 1.456-2.1 5.925 5.925 0 0 1 .953-.763c.169-.111.343-.213.524-.306.089-.05.182-.091.273-.135.047-.02.093-.042.138-.062a7.177 7.177 0 0 1 .714-.267l.145-.045c.049-.015.098-.026.148-.041.098-.029.197-.052.296-.076.049-.013.1-.02.15-.033l.15-.032.151-.028.076-.013.075-.01.153-.024c.057-.01.114-.013.171-.023l.169-.021c.036-.003.073-.008.106-.01l.073-.008.036-.003.042-.002c.057-.003.114-.008.171-.01l.086-.006h.023l.037-.003.145-.007a7.999 7.999 0 0 1 1.708.125 7.917 7.917 0 0 1 2.048.68 8.253 8.253 0 0 1 1.672 1.09l.09.077.089.078c.06.052.114.107.171.159.057.052.112.106.166.16.052.055.107.107.159.164a8.671 8.671 0 0 1 1.41 1.978c.012.026.028.052.04.078l.04.078.075.156c.023.051.05.1.07.153l.065.15a8.848 8.848 0 0 1 .45 1.34.19.19 0 0 0 .201.142.186.186 0 0 0 .172-.184c.01-.246.002-.532-.024-.856z"/></svg><span class="lname">Grafana</span></li><li class="lg-loki" data-name="Grafana Loki" tabindex="0"><span class="glyph" role="img" aria-label="Grafana Loki">LOKI</span><span class="lname"><span class="lang-it">log</span><span class="lang-en" lang="en">log</span></span></li><li class="more" aria-hidden="true"><span><span class="lang-it">+ quello che<br>hai già</span><span class="lang-en" lang="en">+ what you<br>already have</span></span></li></ul></div>
+    </div>
+  </section>
+
+  <section class="sec" id="percorso">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">percorso</span><span class="lang-en" lang="en">background</span></div>
+      <h2><span class="lang-it">Laurea magistrale in Ingegneria Informatica, Politecnico di Milano.</span><span class="lang-en" lang="en">MSc in Computer Engineering, Politecnico di Milano.</span></h2>
+      <div class="tl">
+        <div><span class="y">2017 – 2025</span><h3 class="lang-it">Fondatore del reparto sviluppo di un system integrator</h3><h3 class="lang-en" lang="en">Founder of the development team at a system integrator</h3><p class="lang-it">Industria 4.0, MES, integrazioni, analisi funzionale, offerte.</p><p class="lang-en" lang="en">Industry 4.0, MES, integration, functional analysis, quotes.</p></div>
+        <div><span class="y">2020 · 2024</span><h3 class="lang-it">Laurea triennale e magistrale</h3><h3 class="lang-en" lang="en">BSc and MSc</h3><p class="lang-it">Politecnico di Milano. Entrambe lavorando part-time, ~5 ore al giorno.</p><p class="lang-en" lang="en">Politecnico di Milano. Both while working part-time, ~5 hours a day.</p></div>
+        <div><span class="y">2025 – 2026</span><h3 class="lang-it">Consulente per una multinazionale della logistica</h3><h3 class="lang-en" lang="en">Consultant for a multinational logistics company</h3><p class="lang-it">Fulfillment e-commerce su quattro continenti. Picchi di ~10.000 ordini al giorno per magazzino. Refactor dell'integrazione di rilascio ordini: ~70 % di chiamate API in meno.</p><p class="lang-en" lang="en">E-commerce fulfilment across four continents. Peaks of ~10,000 orders a day per warehouse. Refactor of the order-release integration: ~70 % fewer API calls.</p></div>
+        <div class="now"><span class="y">2026</span><h3 class="lang-it">Libero professionista</h3><h3 class="lang-en" lang="en">Freelance</h3><p class="lang-it">Integration Engineer e consulente IT per aziende di produzione.</p><p class="lang-en" lang="en">Integration Engineer and IT consultant for manufacturing companies.</p></div>
+      </div>
+      <a class="cta" id="toAbout" href="su-di-me/"><span class="lang-it">qualcosa in più su di me →</span><span class="lang-en" lang="en">a bit more about me →</span></a>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contatti">
+    <div class="wrap">
+      <div class="sh"><span class="lang-it">contatti</span><span class="lang-en" lang="en">contact</span></div>
+      <h2><span class="lang-it"><span class="ln">Hai un reparto che vive di copia e incolla?</span><span class="ln"><em>Facciamo due chiacchiere.</em></span></span><span class="lang-en" lang="en"><span class="ln">Got a department living on copy and paste?</span><span class="ln"><em>Let's have a chat.</em></span></span></h2>
+      <p class="lead"><span class="lang-it">Scrivimi. Il caffè lo offro io.</span><span class="lang-en" lang="en">Write to me. Coffee's on me.</span></p>
+      <div class="mail"><a href="mailto:hello@marcoweger.it">hello@marcoweger.it</a><button type="button" class="copy" data-copy="hello@marcoweger.it"><span class="lang-it">copia</span><span class="lang-en" lang="en">copy</span></button></div>
+      <div class="links"><a href="https://www.linkedin.com/in/marco-weger/" target="_blank" rel="noopener">linkedin ↗</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github ↗</a></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Marco Weger · P.IVA 01866180191 · Via Dugnani 8, 26017 Trescore Cremasco (CR)</span>
+    <span class="foot-ver">v0.0.0-dev · 0000000</span>
+    <span class="foot-links"><a href="privacy.html">privacy</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/marco-weger/" target="_blank" rel="noopener">linkedin</a></span>
+  </footer>
 </main>
 
-<footer class="mw-band mw-band--footer foot">
-  <span>© 2026 <b>Marco Weger</b> · Trescore Cremasco (CR) · P.IVA 01866180191 · C.F. WGRMRC98B10D142X</span>
-  <span class="foot-ver">v0.0.0-dev · 0000000</span>
-  <span class="foot-hint lang-it">premi ~ per il terminale</span><span class="foot-hint lang-en" lang="en">press ~ for the terminal</span>
-  <span class="foot-links"><a href="privacy.html">privacy</a><a href="https://github.com/marco-weger" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/marco-w-972471113/" target="_blank" rel="noopener">linkedin</a></span>
-</footer>
 <div id="console" class="console" role="region" aria-label="Terminale" hidden>
   <div class="console-head"><span>marco@weger: ~</span><button id="console-close" class="console-x" type="button" aria-label="Chiudi">esc</button></div>
   <div id="console-out" class="console-out" aria-live="polite"></div>
@@ -164,6 +239,8 @@ Changes not staged for commit:
 </div>
 <canvas id="rain" class="rain" hidden></canvas>
 <!--PAGE-END-->
-<script src="script.js?v=10"></script>
+<script src="script.js?v=12" defer></script>
+<script src="home.js?v=12" defer></script>
+<script src="fx.js?v=12" defer></script>
 </body>
 </html>

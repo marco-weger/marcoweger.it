@@ -8,11 +8,14 @@ Personal site of Marco Weger, integration engineer and IT consultant. Static HTM
 
 | Path | What |
 | --- | --- |
-| `site/index.html` | The page (IT + EN in the same file, `lang-it` / `lang-en` classes) |
-| `site/styles.css` | Page layout and effects |
+| `site/index.html` | The home (IT + EN in the same file, `lang-it` / `lang-en` classes) |
+| `site/home.css`, `site/home.js` | Home layout and the 3D hero (three.js, starts on the first gesture; static hero without WebGL or with reduced motion) |
+| `site/su-di-me/` | "Su di me" page |
+| `site/vendor/three.min.js` | three.js r128, vendored unchanged (MIT) |
+| `site/styles.css` | Layout of the 404 page |
 | `site/mw.css` | MW design tokens and components, copy of `MW/Stile grafico/mw.css`. Regenerate from there, never edit colours by hand |
 | `site/boot.js` | Runs in `<head>`: restores saved language/theme before first paint, sets `html.anim` when motion is allowed |
-| `site/script.js` | Language and theme switch, copy button, scroll effects, hidden terminal |
+| `site/script.js` | Language switch, copy button, method reveal, hidden terminal (home and su-di-me) |
 | `site/fonts.css`, `site/fonts/` | Space Grotesk and JetBrains Mono, self-hosted (SIL OFL 1.1) |
 | `site/privacy.html`, `site/404.html` | Privacy notice and themed 404 |
 | `site/og.png`, `site/favicon*`, `site/apple-touch-icon.png` | Share preview and icons |
@@ -48,3 +51,8 @@ When a CSS/JS file changes, bump the `?v=` query on every page that links it (ca
 
 1. Update `VERSION` and `CHANGELOG.md`.
 2. Merge into `prod` and tag `vX.Y.Z`.
+
+## Credits
+
+- Stack logos on the home: [Simple Icons](https://simpleicons.org/) (CC0), inlined as SVG; the SQL Server icon comes from simple-icons v9 (removed in later versions); OPC UA, Modbus and Loki are plain text badges, not their logos. The marks belong to their respective owners.
+- three.js r128 (MIT), Space Grotesk, JetBrains Mono and Caveat (SIL OFL), all self-hosted.
