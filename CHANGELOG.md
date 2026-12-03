@@ -15,6 +15,11 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 ### Changed
 - Cache-busting query bumped to `v=11`.
 
+## [1.2.3] - 2026-12-02
+
+### Fixed
+- About section: the degree is stated as such ("laurea magistrale in Ingegneria Informatica" / "MSc in Computer Engineering") instead of the professional title, and the start year is 2017.
+
 ## [1.2.2] - 2026-11-27
 
 ### Fixed
