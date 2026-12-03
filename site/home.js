@@ -602,8 +602,8 @@
     capHero.style.opacity = String(1 - clamp((p - 0.03) / 0.06));
     var txt = caption(p); if (midText.textContent !== txt) midText.textContent = txt;
     capMid.style.opacity = String(band(p, 0.09, 0.12, 0.8, 0.84));
-    capEnd.style.opacity = String(clamp((p - 0.88) / 0.05));
-    capEnd.style.pointerEvents = p > 0.9 ? "auto" : "none";
+    capEnd.style.opacity = String(clamp((p - 0.80) / 0.05));
+    capEnd.style.pointerEvents = p > 0.84 ? "auto" : "none";
     liveEl.classList.toggle("on", digitalOn);
     liveLbl.textContent = digitalOn ? "LIVE" : "OFFLINE";
 

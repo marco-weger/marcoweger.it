@@ -61,7 +61,7 @@ html.webgl .track { display: block; height: 380vh; position: relative; z-index: 
 /* static hero (no WebGL, reduced motion, no JS) */
 .hero-wrap { position: relative; z-index: 2; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: 36px; padding: 96px 0 56px; }
 html.webgl .hero-wrap { display: contents; }
-.cap { position: relative; z-index: 4; pointer-events: none;
+.cap { position: relative; z-index: 2; pointer-events: none;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 html.webgl .cap { position: fixed; left: 0; right: 0; transition: opacity .25s, visibility .25s; }
 .cap-in { max-width: 980px; margin: 0 auto; }
