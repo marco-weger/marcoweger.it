@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning: [SemVer](https://semver.org/).
 
+## [1.3.1] - 2026-12-04
+
+### Changed
+- Home meta and OG description: "Analizzo i processi, integro i sistemi e ti do dati con cui decidere. Integration Engineer e consulente IT per aziende di produzione."
+
 ## [1.3.0] - 2026-12-03
 
 New home for the launch: from "integration engineer" to IT consultant for manufacturing companies.
